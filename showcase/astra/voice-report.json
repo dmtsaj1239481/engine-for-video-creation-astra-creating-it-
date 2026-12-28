@@ -1,0 +1,85 @@
+{
+  "frames": 280,
+  "fps": 12,
+  "width": 360,
+  "height": 360,
+  "codec": "h264",
+  "audio": "aac",
+  "audio_duration": 23.332,
+  "video_duration": 23.333333,
+  "drift_seconds": 0.0013329999999989184,
+  "decoded_samples": 18,
+  "warnings": [],
+  "backend": "gl",
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "wall_seconds": 23.076,
+  "cached_frames": 0,
+  "style": "ink",
+  "world": "farm",
+  "timing": "faster-whisper:../asr-base",
+  "shots": 8,
+  "fingerprint": "6cf29238ee98199f2f3d",
+  "review": "Check sheet.jpg and play the output for framing, factual accuracy and timing.",
+  "camera": [
+    {
+      "shot": 1,
+      "focus": "eggs",
+      "frames": 30,
+      "peak_degrees_per_frame": 1.1272,
+      "peak_angular_acceleration": 0.1195
+    },
+    {
+      "shot": 2,
+      "focus": "pond",
+      "frames": 28,
+      "peak_degrees_per_frame": 1.146,
+      "peak_angular_acceleration": 0.1178
+    },
+    {
+      "shot": 3,
+      "focus": "duck",
+      "frames": 58,
+      "peak_degrees_per_frame": 0.9056,
+      "peak_angular_acceleration": 0.0507
+    },
+    {
+      "shot": 4,
+      "focus": "fence",
+      "frames": 21,
+      "peak_degrees_per_frame": 0.4464,
+      "peak_angular_acceleration": 0.0591
+    },
+    {
+      "shot": 5,
+      "focus": "barn",
+      "frames": 40,
+      "peak_degrees_per_frame": 0.4028,
+      "peak_angular_acceleration": 0.031
+    },
+    {
+      "shot": 6,
+      "focus": "feeder",
+      "frames": 54,
+      "peak_degrees_per_frame": 0.1768,
+      "peak_angular_acceleration": 0.0104
+    },
+    {
+      "shot": 7,
+      "focus": "eggs",
+      "frames": 19,
+      "peak_degrees_per_frame": 1.768,
+      "peak_angular_acceleration": 0.2784
+    },
+    {
+      "shot": 8,
+      "focus": "wide",
+      "frames": 30,
+      "peak_degrees_per_frame": 1.7024,
+      "peak_angular_acceleration": 0.1679
+    }
+  ],
+  "levels": {
+    "voice_peak_dbfs": -4.36,
+    "mix_peak_dbfs": -4.1
+  }
+}
