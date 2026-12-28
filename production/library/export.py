@@ -3,7 +3,7 @@ import json, zipfile, struct, hashlib, base64, shutil, io, collections
 
 root = Path(__file__).resolve().parents[2]
 out = root / "renders" / "library"
-out.mkdir(exist_ok=True)
+out.mkdir(parents=True, exist_ok=True)
 src = out.parent / "PO-ANOYA.zip"
 kit = root / "films" / "PO-ANOYA"
 with zipfile.ZipFile(src, "w", zipfile.ZIP_DEFLATED, compresslevel=4) as archive:
