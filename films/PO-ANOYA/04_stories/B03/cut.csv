@@ -1,0 +1,20 @@
+﻿beat,scene,frame_in,frame_out,seconds,key,subject,shot,lens_mm,eye_from,eye_to,roll_from,roll_to,focus_m_from,focus_m_to,action,line_ja
+1,1,0,54,2.25,OPEN.png,Sora,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,The ninth flame hangs upside down,八歳なのに、火は九つ。
+2,1,54,138,3.5,COUNT.png,Sora,high insert,60,"[0.0551, 0.6708, 0.4491]","[0.0733, 0.6071, 0.2735]",0,0,0.809,0.67,Count the eight bases in sequence,ろうそくは、何度数えても八本。
+3,1,138,240,4.25,OPEN.png,Sora,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Stop on the inverted flame,一つだけ、空中で逆さに燃えてる。
+4,2,240,305,2.7083,OPEN.png,Sora,OTS reveal,42,"[0.8748, 0.163, 1.6453]","[0.6375, 0.1141, 1.5019]",0,0,1.87,1.636,Mother waits beyond cake,「そら、願い事は？」
+5,2,305,390,3.5417,K02.png,Sora,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,Sora closes her eyes and blows,目を閉じて、思いきり吹いた。
+6,2,390,480,3.75,K02.png,Sora,high insert,60,"[0.0551, 0.6708, 0.4491]","[0.0733, 0.6071, 0.2735]",0,0,0.809,0.67,Let eight real wicks darken together,八つの火が、いっぺんに消えた。
+7,3,480,554,3.0833,K03.png,flame,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Float the last flame over the cake,残った火は、母の指の方へ。
+8,3,554,636,3.4167,K03.png,flame,MCU track,50,"[-0.5041, 0.027, 1.464]","[-0.1618, 0.054, 1.5392]",0,0,1.549,1.549,Track with the fingers,母が手を引くと、火もついていく。
+9,3,636,720,3.5,K03.png,flame,CU settle,58,"[-0.0722, -0.0361, 1.0321]","[-0.0819, 0.0, 0.936]",0,0,1.035,0.94,Hold in the space between two hands,「ママの願い事は？」
+10,4,720,775,2.2917,K04.png,Hina,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,Inner brow lifts,母の目に、涙が浮かんだ。
+11,4,775,873,4.0833,K04.png,Hina,CU drift,65,"[0.3629, 0.0205, 1.1168]","[0.2074, 0.038, 1.0669]",0,0,1.175,1.087,Tear catches red light,「小さい頃、誕生日に風邪をひいてね」
+12,4,873,960,3.625,K04.png,Hina,CU hold,60,"[0.2108, 0.0, 1.0846]","[0.2108, 0.0, 1.0846]",0,0,1.105,1.105,Let the hand lower,「一度だけ、吹けなかったの」
+13,5,960,1030,2.9167,K05.png,Keiko,medium reframe,38,"[0.9233, 0.3702, 1.6657]","[0.2473, 0.2504, 1.5616]",0,0,1.94,1.601,Keiko unfolds the photograph,祖母が、古い写真を持って来た。
+14,5,1030,1113,3.4583,K05.png,Keiko,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Focus on the old print,八歳の母と、ろうそくが一本。
+15,5,1113,1200,3.625,K05.png,Keiko,CU drift,65,"[0.3629, 0.0205, 1.1168]","[0.2074, 0.038, 1.0669]",0,0,1.175,1.087,Glance from photo to candle,「二人で吹いたら、届くかな」
+16,6,1200,1279,3.2917,WISH.png,Sora,OTS reveal,42,"[0.8748, 0.163, 1.6453]","[0.6375, 0.1141, 1.5019]",0,0,1.87,1.636,Profiles meet across one flame,母と娘が、一緒に息を吹いた。
+17,6,1279,1361,3.4167,WISH.png,Sora,CU settle,58,"[-0.0722, -0.0361, 1.0321]","[-0.0819, 0.0, 0.936]",0,0,1.035,0.94,Beat in warm darkness,火が消えて、二人が笑った。
+18,6,1361,1440,3.2917,WISH.png,Sora,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Use the frozen birthday picture to reset,撮った写真にだけ、まだ写ってる。
+19,7,1440,1488,2,OPEN.png,Sora,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.2354, 0.051, 0.9442]",0,0,0.974,0.974,Return to first pose. Hold hook space clean.,
