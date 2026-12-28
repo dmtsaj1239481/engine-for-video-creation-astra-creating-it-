@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra Studio</title>
+<link rel="icon" href="/static/flare.svg">
+<link rel="stylesheet" href="/static/studio.css">
+<script defer src="/static/studio.js"></script>
+</head>
+<body>
+<header><div class="top">
+  <a href="/" class="wordmark"><img src="/static/flare.svg" width="30" height="30" alt="">Astra <span>Studio</span></a>
+  <div class="tools">
+    <div class="local"><i></i>Local session</div>
+    <button id="openJobs" class="outline"><span data-icon="library"></span>Library <b id="jobCount" hidden></b></button>
+  </div>
+</div></header>
+<main>
+  <aside>
+    <form id="film">
+      <div class="row"><h1>New film</h1><button type="button" id="openSettings" class="subtle"><span data-icon="sliders"></span>Settings</button></div>
+      <div id="sources" class="tabs" aria-label="Start with">
+        <button type="button" data-mode="topic" aria-pressed="true">Topic</button>
+        <button type="button" data-mode="script">Script</button>
+        <button type="button" data-mode="audio">Voiceover</button>
+        <button type="button" data-mode="transcript">Transcript</button>
+      </div>
+      <div id="storyInput">
+        <textarea id="content" rows="4" maxlength="1800" aria-label="Topic" placeholder="Describe what happens in your film">How to build an automated duck farm</textarea>
+        <div class="drop" id="audioBox" hidden>
+          <span data-icon="mic"></span><strong>Choose a recording</strong>
+          <small>WAV, MP3, FLAC, M4A and more</small>
+          <input type="file" id="audio" accept=".mp3,.wav,.ogg,.aac,.mp4,.webm,.opus,.flac,.m4a" aria-label="Voiceover">
+        </div>
+        <div class="drop" id="textBox" hidden>
+          <span data-icon="file"></span><strong>Choose a transcript</strong>
+          <small>SRT, VTT, JSON or TXT</small>
+          <input type="file" id="transcript" accept=".txt,.json,.vtt,.srt" aria-label="Transcript">
+        </div>
+        <div class="hint" id="hint"></div>
+      </div>
+      <section class="settings">
+        <label>World<select id="world"></select></label>
+        <label>Planner<select id="planner"></select></label>
+        <label id="voiceLabel">Narration<select id="tts"></select></label>
+        <label id="modelLabel" hidden>Whisper model<select id="model"></select></label>
+        <label>Language<select id="language"></select></label>
+      </section>
+      <label hidden id="layoutLabel">Scene JSON
+        <input type="file" accept=".json" id="assets">
+      </label>
+      <section class="output">
+        <div class="row"><h2>Output</h2><label class="toggle"><input type="checkbox" id="captions" checked>Captions</label></div>
+        <div class="aspects" aria-label="Aspect ratio">
+          <button type="button" data-shape="9:16" aria-pressed="true"><i></i>9:16</button>
+          <button type="button" data-shape="16:9"><i></i>16:9</button>
+          <button type="button" data-shape="1:1"><i></i>1:1</button>
+        </div>
+        <div class="settings">
+          <label>Quality<select id="quality"></select></label><label>Frame rate<select id="fps"></select></label>
+        </div>
+      </section>
+      <label id="consent" hidden><input type="checkbox" id="remote">Allow the selected services to receive text. Charges may apply.</label>
+      <div class="actions">
+        <button id="make" class="primary" type="submit"><span data-icon="play"></span>Render film</button>
+        <button id="plan" class="outline" type="submit"><span data-icon="board"></span>Plan only</button>
+      </div>
+      <small class="note" id="planHint">Plan only prepares speech and shots for review.</small>
+    </form>
+  </aside>
+  <section class="workspace">
+    <section id="preview">
+      <div class="row strip"><h2>Style preview</h2><span class="subtle">Sample still</span></div>
+      <div class="stage" id="stage">
+        <img id="sample" alt="">
+        <div class="guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button id="expand" class="glass" aria-label="Enlarge style preview"><span data-icon="expand"></span></button>
+        <div class="caption"><h3 id="styleName"></h3><p id="styleDesc"></p></div>
+      </div>
+    </section>
+    <section id="result" hidden>
+      <div class="row strip"><h2 id="filmName"></h2><button class="subtle" id="back"><span data-icon="close"></span>Close</button></div>
+      <div class="screen">
+        <video playsinline controls preload="metadata" id="player" hidden></video>
+        <div class="state" id="status">
+          <div class="loading"><img src="/static/flare.svg" alt="" width="42" height="42"></div>
+          <h3 id="phase" role="status"></h3>
+          <p id="detail"></p>
+          <progress max="100" id="progress" aria-label="Rendering"></progress>
+        </div>
+      </div>
+      <div id="jobActions">
+        <button class="outline" id="stop" hidden>Stop</button>
+        <button class="outline" id="retry" hidden>Retry</button>
+        <button class="outline" id="edit" hidden><span data-icon="board"></span>Edit storyboard</button>
+        <button class="outline" id="logs"><span data-icon="file"></span>Log</button>
+        <a id="download" class="primary" hidden><span data-icon="download"></span>Save MP4</a>
+      </div>
+      <div id="extra"></div>
+    </section>
+    <div class="styleBar">
+      <div class="row strip"><h2>Visual style</h2>
+        <button class="subtle" id="openGallery"><span data-icon="grid"></span>All styles</button>
+      </div>
+      <div id="styles"></div>
+    </div>
+  </section>
+</main>
+<dialog id="drawer">
+  <div class="row"><h2 id="panelName"></h2><button aria-label="Close panel" class="subtle" id="dismiss"><span data-icon="close"></span></button></div>
+  <section id="settings" hidden>
+    <label>Voice identifier<input id="voice" placeholder="Provider default" maxlength="150"></label>
+    <p>Enter the name or ID used by your speech provider. Configure API keys on the host.</p>
+    <div class="settings">
+      <label>Word timing<select id="align"></select></label>
+      <label id="advancedModel">Whisper model</label>
+    </div>
+    <p>Auto uses supplied timestamps first. Speech recognition may download model weights. Estimate requires text.</p>
+    <label class="toggle"><input type="checkbox" id="sfx" checked>Sound effects</label>
+    <label class="toggle"><input type="checkbox" id="music">Instrumental score</label>
+    <button class="primary" id="save">Done</button>
+  </section>
+  <section id="gallery" hidden></section>
+  <section id="history" hidden></section>
+  <section id="log" hidden><pre id="console"></pre></section>
+  <section id="editor" hidden>
+    <p>Adjust the framing and sound on each shot. The new film reuses this recording. The original stays in your library.</p>
+    <audio id="listen" controls></audio>
+    <div id="shots"></div>
+    <details><summary>Advanced JSON</summary><textarea id="raw" aria-label="Storyboard JSON" spellcheck="false"></textarea></details>
+    <button class="primary" id="rerender">Render storyboard</button>
+    <p id="boardError" role="alert"></p>
+  </section>
+</dialog>
+<dialog id="large"><img alt=""><button id="shrink" class="glass" aria-label="Close preview"><span data-icon="close"></span></button></dialog>
+<div id="message" role="alert" hidden></div>
+</body></html>

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astra-film-studio"
+version = "0.1.0"
+description = "A local, voice-first 3D short film studio"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<3", "moderngl>=5.10,<6", "glcontext>=3,<4",
+  "pillow>=10.4,<13", "espeakng-loader>=0.2.4,<0.3",
+  "fastapi>=0.116,<1","uvicorn>=0.32,<1","python-multipart>=0.0.20,<1"
+]
+
+[project.optional-dependencies]
+audio = ["faster-whisper>=1.1,<2", "edge-tts>=7,<8"]
+kokoro = ["kokoro-onnx>=0.6,<0.7","onnxruntime>=1.18,<2"]
+test = ["httpx>=0.28,<1"]
+
+[project.scripts]
+astra="astra.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["astra","astra.worlds"]
+
+[tool.setuptools.package-data]
+astra = ["glsl/*","fonts/*","prompts/*.md","static/*.*","static/styles/*.jpg"]

@@ -1,0 +1,2 @@
+# Local CPU neural voice. Fetch weights separately with scripts/get_kokoro.py.
+kokoro-onnx>=0.6.1,<0.7
