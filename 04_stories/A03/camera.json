@@ -1,0 +1,523 @@
+{
+  "id": "A03",
+  "title": "Twenty years on hold • 明日の私が、玄関にいる。",
+  "fps": 24,
+  "ratio": "9:16",
+  "gate_height_mm": 24,
+  "origin": "active feature specified by action, local coordinates, metres, aim at [0,0,0]",
+  "shots": [
+    {
+      "beat": 1,
+      "scene": 1,
+      "frame_in": 0,
+      "frame_out": 54,
+      "seconds": 2.25,
+      "key": "OPEN.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Both ages align in the monitor",
+      "line_ja": "明日の私が、玄関にいる。"
+    },
+    {
+      "beat": 2,
+      "scene": 1,
+      "frame_in": 54,
+      "frame_out": 138,
+      "seconds": 3.5,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Trace the silver streak with an eye move",
+      "line_ja": "今の私より、ずっと年を取ってる。"
+    },
+    {
+      "beat": 3,
+      "scene": 1,
+      "frame_in": 138,
+      "frame_out": 240,
+      "seconds": 4.25,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "eye_to": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.105,
+      "focus_m_to": 1.105,
+      "action": "Hold her pleading eyes and the red arc",
+      "line_ja": "「明日も、ここに来るの」と言った。"
+    },
+    {
+      "beat": 4,
+      "scene": 2,
+      "frame_in": 240,
+      "frame_out": 305,
+      "seconds": 2.7083,
+      "key": "K02.png",
+      "subject": "canopy",
+      "shot": "Dutch CU",
+      "lens_mm": 48,
+      "eye_from": [
+        -0.1324,
+        0.0569,
+        1.0779
+      ],
+      "eye_to": [
+        -0.0446,
+        -0.0298,
+        0.8509
+      ],
+      "roll_from": -7,
+      "roll_to": -7,
+      "focus_m_from": 1.087,
+      "focus_m_to": 0.853,
+      "action": "Round view through the peephole",
+      "line_ja": "のぞき穴からは、傘しか見えない。"
+    },
+    {
+      "beat": 5,
+      "scene": 2,
+      "frame_in": 305,
+      "frame_out": 390,
+      "seconds": 3.5417,
+      "key": "K02.png",
+      "subject": "canopy",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0551,
+        0.6708,
+        0.4491
+      ],
+      "eye_to": [
+        0.0733,
+        0.6071,
+        0.2735
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.809,
+      "focus_m_to": 0.67,
+      "action": "Tilt down to the gap under the hook",
+      "line_ja": "地面から、少し浮いている。"
+    },
+    {
+      "beat": 6,
+      "scene": 2,
+      "frame_in": 390,
+      "frame_out": 480,
+      "seconds": 3.75,
+      "key": "K02.png",
+      "subject": "canopy",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        0.8748,
+        0.163,
+        1.6453
+      ],
+      "eye_to": [
+        0.6375,
+        0.1141,
+        1.5019
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.87,
+      "focus_m_to": 1.636,
+      "action": "Keiko enters foreground and interrupts",
+      "line_ja": "鍵を開けようとしたら、母が止めた。"
+    },
+    {
+      "beat": 7,
+      "scene": 3,
+      "frame_in": 480,
+      "frame_out": 554,
+      "seconds": 3.0833,
+      "key": "K03.png",
+      "subject": "Keiko",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Follow the grandmother's palm",
+      "line_ja": "「その鍵、まだある？」"
+    },
+    {
+      "beat": 8,
+      "scene": 3,
+      "frame_in": 554,
+      "frame_out": 636,
+      "seconds": 3.4167,
+      "key": "K03.png",
+      "subject": "Keiko",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "See red thread across Keiko's skin",
+      "line_ja": "母が見せたのは、赤い糸のついた合鍵。"
+    },
+    {
+      "beat": 9,
+      "scene": 3,
+      "frame_in": 636,
+      "frame_out": 720,
+      "seconds": 3.5,
+      "key": "K03.png",
+      "subject": "Keiko",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.0722,
+        -0.0361,
+        1.0321
+      ],
+      "eye_to": [
+        -0.0819,
+        0.0,
+        0.936
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.035,
+      "focus_m_to": 0.94,
+      "action": "Hina recognises a notch near the bow",
+      "line_ja": "私が子どもの頃、なくしたはずの鍵だ。"
+    },
+    {
+      "beat": 10,
+      "scene": 4,
+      "frame_in": 720,
+      "frame_out": 775,
+      "seconds": 2.2917,
+      "key": "K04.png",
+      "subject": "Hina54",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2466,
+        -0.2231,
+        0.8601
+      ],
+      "eye_to": [
+        -0.3263,
+        -0.1693,
+        0.8077
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.922,
+      "focus_m_to": 0.887,
+      "action": "Play older Hina’s lips through the wet panel",
+      "line_ja": "「入れてほしいんじゃない」"
+    },
+    {
+      "beat": 11,
+      "scene": 4,
+      "frame_in": 775,
+      "frame_out": 873,
+      "seconds": 4.0833,
+      "key": "K04.png",
+      "subject": "Hina54",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Track her palm down the glass",
+      "line_ja": "「その鍵を、私から隠して」"
+    },
+    {
+      "beat": 12,
+      "scene": 4,
+      "frame_in": 873,
+      "frame_out": 960,
+      "seconds": 3.625,
+      "key": "K04.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Fingers peel away one by one",
+      "line_ja": "女の人が、ドアから手を離した。"
+    },
+    {
+      "beat": 13,
+      "scene": 5,
+      "frame_in": 960,
+      "frame_out": 1030,
+      "seconds": 2.9167,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4246,
+        0.2015,
+        1.5848
+      ],
+      "eye_to": [
+        0.9168,
+        0.685,
+        2.8217
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.653,
+      "focus_m_to": 3.045,
+      "action": "Rack past the doorstep to the empty garden",
+      "line_ja": "玄関を開けると、誰もいない。"
+    },
+    {
+      "beat": 14,
+      "scene": 5,
+      "frame_in": 1030,
+      "frame_out": 1113,
+      "seconds": 3.4583,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0551,
+        0.6708,
+        0.4491
+      ],
+      "eye_to": [
+        0.0733,
+        0.6071,
+        0.2735
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.809,
+      "focus_m_to": 0.67,
+      "action": "Reveal two keys hanging on one thread",
+      "line_ja": "手の中の鍵が、二本になってた。"
+    },
+    {
+      "beat": 15,
+      "scene": 5,
+      "frame_in": 1113,
+      "frame_out": 1200,
+      "seconds": 3.625,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Glint along the new key without legible marks",
+      "line_ja": "一本だけ、明日の日付が刻んである。"
+    },
+    {
+      "beat": 16,
+      "scene": 6,
+      "frame_in": 1200,
+      "frame_out": 1279,
+      "seconds": 3.2917,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Time cut to silver at the temple",
+      "line_ja": "二十年たって、やっと分かった。"
+    },
+    {
+      "beat": 17,
+      "scene": 6,
+      "frame_in": 1279,
+      "frame_out": 1361,
+      "seconds": 3.4167,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Frame her outside with a red canopy",
+      "line_ja": "毎晩、あの家に帰る夢を見る。"
+    },
+    {
+      "beat": 18,
+      "scene": 6,
+      "frame_in": 1361,
+      "frame_out": 1440,
+      "seconds": 3.2917,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Index finger closes the button travel",
+      "line_ja": "ベルを押すと、昔の私が出る。"
+    },
+    {
+      "beat": 19,
+      "scene": 7,
+      "frame_in": 1440,
+      "frame_out": 1488,
+      "seconds": 2,
+      "key": "OPEN.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.974,
+      "action": "Return to first pose. Hold hook space clean.",
+      "line_ja": ""
+    }
+  ]
+}

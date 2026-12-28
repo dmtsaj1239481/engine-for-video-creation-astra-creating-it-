@@ -1,0 +1,20 @@
+﻿beat,scene,frame_in,frame_out,seconds,key,subject,shot,lens_mm,eye_from,eye_to,roll_from,roll_to,focus_m_from,focus_m_to,action,line_ja
+1,1,0,54,2.25,OPEN.png,Sora,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,One deep impossible rise of the quilt,空の布団が、息をした。
+2,1,54,138,3.5,K01.png,Sora,low CU,45,"[-0.2466, -0.2231, 0.8601]","[-0.3263, -0.1693, 0.8077]",0,0,0.922,0.887,Keep Sora’s chin and crest in shot,すうっと膨らんで、ゆっくり沈む。
+3,1,138,240,4.25,K01.png,Sora,Dutch CU,48,"[-0.1324, 0.0569, 1.0779]","[-0.0446, -0.0298, 0.8509]",-7,-7,1.087,0.853,Peek through the opening at empty tatami,そらは、中をのぞいた。誰もいない。
+4,2,240,305,2.7083,K02.png,Sora,high insert,60,"[0.0551, 0.6708, 0.4491]","[0.0733, 0.6071, 0.2735]",0,0,0.809,0.67,Palm lands beside gold stars,ここだけ、あったかい。
+5,2,305,390,3.5417,K02.png,Sora,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Let fingers move with the pulse,手を置くと、鼓動まで伝わってくる。
+6,2,390,480,3.75,K02.png,Sora,CU drift,65,"[0.3629, 0.0205, 1.1168]","[0.2074, 0.038, 1.0669]",0,0,1.175,1.087,Sora glances toward the chair,そのリズム、どこかで聞いた。
+7,3,480,554,3.0833,K03.png,Keiko,OTS reveal,42,"[0.8748, 0.163, 1.6453]","[0.6375, 0.1141, 1.5019]",0,0,1.87,1.636,Cut to Keiko breathing in sleep,おばあちゃんだ。
+8,3,554,636,3.4167,K03.png,Keiko,CU drift,65,"[0.3629, 0.0205, 1.1168]","[0.2074, 0.038, 1.0669]",0,0,1.175,1.087,Match Keiko’s shoulders on inhale,椅子で眠ってる。胸が上下するたび、
+9,3,636,720,3.5,K03.png,Keiko,CU hold,60,"[0.2108, 0.0, 1.0846]","[0.2108, 0.0, 1.0846]",0,0,1.105,1.105,Match back to the moving quilt,布団も、同じだけ膨らんだ。
+10,4,720,775,2.2917,K04.png,Sora,CU hold,60,"[0.2108, 0.0, 1.0846]","[0.2108, 0.0, 1.0846]",0,0,1.105,1.105,Freeze on Sora’s listening face,急に、音が止まった。
+11,4,775,873,4.0833,K04.png,Sora,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,Her ear touches the stitched line,「おばあちゃん？」耳を当てたら、
+12,4,873,960,3.625,K04.png,Sora,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,One little bounce breaks the stillness,布団の中から、小さなくしゃみ。
+13,5,960,1030,2.9167,K05.png,Keiko,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,Keiko’s glasses slip on the sneeze,椅子でも、同じくしゃみ。
+14,5,1030,1113,3.4583,K05.png,Keiko,MCU track,50,"[-0.5041, 0.027, 1.464]","[-0.1618, 0.054, 1.5392]",0,0,1.549,1.549,Keiko lifts the corner and smiles,「ごめんね。先に夢だけ寝かせたの」
+15,5,1113,1200,3.625,K05.png,Keiko,CU settle,58,"[-0.0722, -0.0361, 1.0321]","[-0.0819, 0.0, 0.936]",0,0,1.035,0.94,Tuck the girl in beneath the stars,二人で笑って、布団に入った。
+16,6,1200,1279,3.2917,K06.png,Sora,wide pull,30,"[0.4246, 0.2015, 1.5848]","[0.9168, 0.685, 2.8217]",0,0,1.653,3.045,Find the second mattress behind them,その隣に、もう一組。
+17,6,1279,1361,3.4167,K06.png,Sora,CU drift,65,"[0.3629, 0.0205, 1.1168]","[0.2074, 0.038, 1.0669]",0,0,1.175,1.087,"Eyes move first, then chin",「ねえ、あれは誰の夢？」
+18,6,1361,1440,3.2917,K06.png,Sora,low CU,45,"[-0.2466, -0.2231, 0.8601]","[-0.3263, -0.1693, 0.8077]",0,0,0.922,0.887,Let the far quilt begin to rise,二人とも、まだ起きてるのに。
+19,7,1440,1488,2,OPEN.png,Sora,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.2354, 0.051, 0.9442]",0,0,0.974,0.974,Return to first pose. Hold hook space clean.,
