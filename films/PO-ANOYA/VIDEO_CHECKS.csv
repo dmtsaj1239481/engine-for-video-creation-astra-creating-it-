@@ -1,0 +1,12 @@
+file,frames_24fps,seconds,width,height,codec
+04_stories/A01/timing.mp4,1488,62.0,720,1280,h264
+04_stories/A02/timing.mp4,1488,62.0,720,1280,h264
+04_stories/A03/timing.mp4,1488,62.0,720,1280,h264
+04_stories/B01/timing.mp4,1488,62.0,720,1280,h264
+04_stories/B02/timing.mp4,1488,62.0,720,1280,h264
+04_stories/B03/timing.mp4,1488,62.0,720,1280,h264
+04_stories/B04/timing.mp4,1488,62.0,720,1280,h264
+04_stories/L/timing.mp4,18720,780.0,1280,720,h264
+06_motion/birthday.mp4,144,6.0,720,1280,h264
+06_motion/portrait.mp4,144,6.0,720,1280,h264
+06_motion/wide.mp4,144,6.0,1280,720,h264
