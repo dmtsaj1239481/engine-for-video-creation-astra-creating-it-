@@ -1,0 +1,3898 @@
+{
+  "id": "L",
+  "title": "雨を返す傘 • The Umbrella That Returned the Rain",
+  "fps": 24,
+  "ratio": "16:9",
+  "gate_height_mm": 24,
+  "origin": "active feature specified by action, local coordinates, metres, aim at [0,0,0]",
+  "shots": [
+    {
+      "beat": 1,
+      "scene": 1,
+      "frame_in": 0,
+      "frame_out": 93,
+      "seconds": 3.875,
+      "key": "OPEN.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "A silver-haired face fills a single drop",
+      "line_ja": "傘のしずくに、二十年後の私がいた。"
+    },
+    {
+      "beat": 2,
+      "scene": 1,
+      "frame_in": 93,
+      "frame_out": 235,
+      "seconds": 5.9167,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Young Hina leans closer, reflection holds",
+      "line_ja": "顔を近づけても、向こうの私は動かない。"
+    },
+    {
+      "beat": 3,
+      "scene": 1,
+      "frame_in": 235,
+      "frame_out": 373,
+      "seconds": 5.75,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Follow the trapped tear",
+      "line_ja": "私よりも先に、あの人の方が泣き出した。"
+    },
+    {
+      "beat": 4,
+      "scene": 1,
+      "frame_in": 373,
+      "frame_out": 499,
+      "seconds": 5.25,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Her lips form three syllables",
+      "line_ja": "それから、口だけがゆっくり動いた。"
+    },
+    {
+      "beat": 5,
+      "scene": 1,
+      "frame_in": 499,
+      "frame_out": 638,
+      "seconds": 5.7917,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Let the warning land on still eyes",
+      "line_ja": "「三つ目の音を、忘れないで」"
+    },
+    {
+      "beat": 6,
+      "scene": 1,
+      "frame_in": 638,
+      "frame_out": 780,
+      "seconds": 5.9167,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Match crescent glint to sunlit hall",
+      "line_ja": "あの日の朝、雨はまだ降っていなかった。"
+    },
+    {
+      "beat": 7,
+      "scene": 2,
+      "frame_in": 780,
+      "frame_out": 873,
+      "seconds": 3.875,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Hina kneels on the raised floor",
+      "line_ja": "「ママ、ちょっとしゃがんで」"
+    },
+    {
+      "beat": 8,
+      "scene": 2,
+      "frame_in": 873,
+      "frame_out": 1015,
+      "seconds": 5.9167,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Child offers a brass crescent",
+      "line_ja": "そらが、小さな月のピンを差し出した。"
+    },
+    {
+      "beat": 9,
+      "scene": 2,
+      "frame_in": 1015,
+      "frame_out": 1153,
+      "seconds": 5.75,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        1.0055,
+        0.1874,
+        1.8911
+      ],
+      "eye_to": [
+        0.7328,
+        0.1311,
+        1.7263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.15,
+      "focus_m_to": 1.88,
+      "action": "Tiny fingers sweep aside the fringe",
+      "line_ja": "「今日は私が留める。こっち向いて」"
+    },
+    {
+      "beat": 10,
+      "scene": 2,
+      "frame_in": 1153,
+      "frame_out": 1279,
+      "seconds": 5.25,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Catch the laugh after a slip",
+      "line_ja": "一度失敗して、二人で笑った。"
+    },
+    {
+      "beat": 11,
+      "scene": 2,
+      "frame_in": 1279,
+      "frame_out": 1418,
+      "seconds": 5.7917,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Child checks the result at arm's length",
+      "line_ja": "「これで、遠くからでもママって分かる」"
+    },
+    {
+      "beat": 12,
+      "scene": 2,
+      "frame_in": 1418,
+      "frame_out": 1560,
+      "seconds": 5.9167,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Hold the mother's half smile",
+      "line_ja": "その朝の約束を、今でも覚えている。"
+    },
+    {
+      "beat": 13,
+      "scene": 3,
+      "frame_in": 1560,
+      "frame_out": 1653,
+      "seconds": 3.875,
+      "key": "K03.png",
+      "subject": "Sora",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Open the school bag on the threshold",
+      "line_ja": "宿題は、町の好きな音を三つ集めること。"
+    },
+    {
+      "beat": 14,
+      "scene": 3,
+      "frame_in": 1653,
+      "frame_out": 1795,
+      "seconds": 5.9167,
+      "key": "K03.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Introduce the scratched silver recorder",
+      "line_ja": "祖母が古い録音機を貸してくれた。"
+    },
+    {
+      "beat": 15,
+      "scene": 3,
+      "frame_in": 1795,
+      "frame_out": 1933,
+      "seconds": 5.75,
+      "key": "K03.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Light flicks on in the tiny display",
+      "line_ja": "赤いボタンを押すと、小さな窓が光る。"
+    },
+    {
+      "beat": 16,
+      "scene": 3,
+      "frame_in": 1933,
+      "frame_out": 2059,
+      "seconds": 5.25,
+      "key": "K03.png",
+      "subject": "Sora",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Sora looks up hopefully",
+      "line_ja": "「おばあちゃんも、一緒に探しに行こうよ」"
+    },
+    {
+      "beat": 17,
+      "scene": 3,
+      "frame_in": 2059,
+      "frame_out": 2198,
+      "seconds": 5.7917,
+      "key": "K03.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Keiko gestures toward her sewing table",
+      "line_ja": "「最後の一つは、うちで録っておくれ」"
+    },
+    {
+      "beat": 18,
+      "scene": 3,
+      "frame_in": 2198,
+      "frame_out": 2340,
+      "seconds": 5.9167,
+      "key": "K03.png",
+      "subject": "Sora",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Recorder slides into the inner pocket",
+      "line_ja": "「じゃあ、帰ったらね。約束だよ」"
+    },
+    {
+      "beat": 19,
+      "scene": 4,
+      "frame_in": 2340,
+      "frame_out": 2433,
+      "seconds": 3.875,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Rain starts on the school gate",
+      "line_ja": "学校が終わる頃、急に空が暗くなった。"
+    },
+    {
+      "beat": 20,
+      "scene": 4,
+      "frame_in": 2433,
+      "frame_out": 2575,
+      "seconds": 5.9167,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2835,
+        -0.2564,
+        0.9887
+      ],
+      "eye_to": [
+        -0.3751,
+        -0.1946,
+        0.9284
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.06,
+      "focus_m_to": 1.02,
+      "action": "Find the yellow hood at gutter height",
+      "line_ja": "そらは校門の下に、しゃがみ込んでいた。"
+    },
+    {
+      "beat": 21,
+      "scene": 4,
+      "frame_in": 2575,
+      "frame_out": 2713,
+      "seconds": 5.75,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Isolate a bead swelling on the spout",
+      "line_ja": "雨どいから、一秒おきに落ちるしずく。"
+    },
+    {
+      "beat": 22,
+      "scene": 4,
+      "frame_in": 2713,
+      "frame_out": 2839,
+      "seconds": 5.25,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Splash on a hollow metal cover",
+      "line_ja": "金属のふたに当たると、小さな鐘みたいだ。"
+    },
+    {
+      "beat": 23,
+      "scene": 4,
+      "frame_in": 2839,
+      "frame_out": 2978,
+      "seconds": 5.7917,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Sora cups one ear beside the mic",
+      "line_ja": "「一つ目。学校が、おやすみって言う音」"
+    },
+    {
+      "beat": 24,
+      "scene": 4,
+      "frame_in": 2978,
+      "frame_out": 3120,
+      "seconds": 5.9167,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "medium reframe",
+      "lens_mm": 38,
+      "eye_from": [
+        1.0613,
+        0.4255,
+        1.9146
+      ],
+      "eye_to": [
+        0.2843,
+        0.2878,
+        1.795
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.23,
+      "focus_m_to": 1.84,
+      "action": "Widen to the familiar lane",
+      "line_ja": "私たちは、遠回りして帰ることにした。"
+    },
+    {
+      "beat": 25,
+      "scene": 5,
+      "frame_in": 3120,
+      "frame_out": 3213,
+      "seconds": 3.875,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Shelter beneath the teal fascia",
+      "line_ja": "コンビニのひさしで、雨宿りをした。"
+    },
+    {
+      "beat": 26,
+      "scene": 5,
+      "frame_in": 3213,
+      "frame_out": 3355,
+      "seconds": 5.9167,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Sleeves of thin plastic rustle",
+      "line_ja": "扉が開くたび、傘の袋が風で鳴る。"
+    },
+    {
+      "beat": 27,
+      "scene": 5,
+      "frame_in": 3355,
+      "frame_out": 3493,
+      "seconds": 5.75,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Sora hands Hina the device",
+      "line_ja": "「これ、二つ目にしよう。聞いてみて」"
+    },
+    {
+      "beat": 28,
+      "scene": 5,
+      "frame_in": 3493,
+      "frame_out": 3619,
+      "seconds": 5.25,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Mother brings the speaker close",
+      "line_ja": "再生すると、風のあとに私の声がした。"
+    },
+    {
+      "beat": 29,
+      "scene": 5,
+      "frame_in": 3619,
+      "frame_out": 3758,
+      "seconds": 5.7917,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Hold disbelief, thumb over stop",
+      "line_ja": "「白い線の手前で、立ち止まって」"
+    },
+    {
+      "beat": 30,
+      "scene": 5,
+      "frame_in": 3758,
+      "frame_out": 3900,
+      "seconds": 5.9167,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Pull to unbroken mother and child two-shot",
+      "line_ja": "私はまだ、そんなこと言っていない。"
+    },
+    {
+      "beat": 31,
+      "scene": 6,
+      "frame_in": 3900,
+      "frame_out": 3993,
+      "seconds": 3.875,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Reveal umbrella above the far curb",
+      "line_ja": "横断歩道の向こうに、赤い傘が見えた。"
+    },
+    {
+      "beat": 32,
+      "scene": 6,
+      "frame_in": 3993,
+      "frame_out": 4135,
+      "seconds": 5.9167,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Track beads toward the cloth",
+      "line_ja": "そこだけ、雨が上に向かっている。"
+    },
+    {
+      "beat": 33,
+      "scene": 6,
+      "frame_in": 4135,
+      "frame_out": 4273,
+      "seconds": 5.75,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        1.0055,
+        0.1874,
+        1.8911
+      ],
+      "eye_to": [
+        0.7328,
+        0.1311,
+        1.7263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.15,
+      "focus_m_to": 1.88,
+      "action": "Sora points from the near side",
+      "line_ja": "「ママ、あの人も月をつけてるよ」"
+    },
+    {
+      "beat": 34,
+      "scene": 6,
+      "frame_in": 4273,
+      "frame_out": 4399,
+      "seconds": 5.25,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Find the aged face and identical pin",
+      "line_ja": "左のこめかみに、私と同じ留め具。"
+    },
+    {
+      "beat": 35,
+      "scene": 6,
+      "frame_in": 4399,
+      "frame_out": 4538,
+      "seconds": 5.7917,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Pedestrian signal changes as figure dissolves",
+      "line_ja": "信号が変わると、傘だけが残った。"
+    },
+    {
+      "beat": 36,
+      "scene": 6,
+      "frame_in": 4538,
+      "frame_out": 4680,
+      "seconds": 5.9167,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Retreat along the safe side street",
+      "line_ja": "私はそらの手を引いて、家に戻った。"
+    },
+    {
+      "beat": 37,
+      "scene": 7,
+      "frame_in": 4680,
+      "frame_out": 4773,
+      "seconds": 3.875,
+      "key": "K07.png",
+      "subject": "Keiko",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Pass the recorder between two hands",
+      "line_ja": "玄関で、母に録音を聞かせた。"
+    },
+    {
+      "beat": 38,
+      "scene": 7,
+      "frame_in": 4773,
+      "frame_out": 4915,
+      "seconds": 5.9167,
+      "key": "K07.png",
+      "subject": "Keiko",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Keiko listens with her eyes closed",
+      "line_ja": "一度目は、目を閉じて。"
+    },
+    {
+      "beat": 39,
+      "scene": 7,
+      "frame_in": 4915,
+      "frame_out": 5053,
+      "seconds": 5.75,
+      "key": "K07.png",
+      "subject": "Keiko",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Index finger sets a precise pulse",
+      "line_ja": "二度目は、指で机をたたきながら。"
+    },
+    {
+      "beat": 40,
+      "scene": 7,
+      "frame_in": 5053,
+      "frame_out": 5179,
+      "seconds": 5.25,
+      "key": "K07.png",
+      "subject": "Keiko",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Thumb stops before the warning",
+      "line_ja": "三度目は、声の直前で止めた。"
+    },
+    {
+      "beat": 41,
+      "scene": 7,
+      "frame_in": 5179,
+      "frame_out": 5318,
+      "seconds": 5.7917,
+      "key": "K07.png",
+      "subject": "Keiko",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Lean close across the table",
+      "line_ja": "「この、カチッていう音。聞こえる？」"
+    },
+    {
+      "beat": 42,
+      "scene": 7,
+      "frame_in": 5318,
+      "frame_out": 5460,
+      "seconds": 5.9167,
+      "key": "K07.png",
+      "subject": "Keiko",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Shift to a drawer sliding open",
+      "line_ja": "母は、棚の奥から木箱を出した。"
+    },
+    {
+      "beat": 43,
+      "scene": 8,
+      "frame_in": 5460,
+      "frame_out": 5553,
+      "seconds": 3.875,
+      "key": "K08.png",
+      "subject": "Keiko",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "An old instant print emerges",
+      "line_ja": "箱の中には、雨の日の写真が一枚。"
+    },
+    {
+      "beat": 44,
+      "scene": 8,
+      "frame_in": 5553,
+      "frame_out": 5695,
+      "seconds": 5.9167,
+      "key": "K08.png",
+      "subject": "Keiko",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2835,
+        -0.2564,
+        0.9887
+      ],
+      "eye_to": [
+        -0.3751,
+        -0.1946,
+        0.9284
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.06,
+      "focus_m_to": 1.02,
+      "action": "Focus on a child's face",
+      "line_ja": "八歳の私が、校門の前で笑っている。"
+    },
+    {
+      "beat": 45,
+      "scene": 8,
+      "frame_in": 5695,
+      "frame_out": 5833,
+      "seconds": 5.75,
+      "key": "K08.png",
+      "subject": "Keiko",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Draw attention to Keiko in the picture",
+      "line_ja": "後ろにいるのは、今と同じ年頃の母だ。"
+    },
+    {
+      "beat": 46,
+      "scene": 8,
+      "frame_in": 5833,
+      "frame_out": 5959,
+      "seconds": 5.25,
+      "key": "K08.png",
+      "subject": "Keiko",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Trace a silver reflection in the photo",
+      "line_ja": "でも、ガラスに映った母だけが白髪だった。"
+    },
+    {
+      "beat": 47,
+      "scene": 8,
+      "frame_in": 5959,
+      "frame_out": 6098,
+      "seconds": 5.7917,
+      "key": "K08.png",
+      "subject": "Keiko",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Grandmother tilts her glasses down",
+      "line_ja": "「私にも、会いに来たのよ」"
+    },
+    {
+      "beat": 48,
+      "scene": 8,
+      "frame_in": 6098,
+      "frame_out": 6240,
+      "seconds": 5.9167,
+      "key": "K08.png",
+      "subject": "Keiko",
+      "shot": "medium reframe",
+      "lens_mm": 38,
+      "eye_from": [
+        1.0613,
+        0.4255,
+        1.9146
+      ],
+      "eye_to": [
+        0.2843,
+        0.2878,
+        1.795
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.23,
+      "focus_m_to": 1.84,
+      "action": "Hold the daughter's reaction",
+      "line_ja": "「誰が？」「未来の私が」"
+    },
+    {
+      "beat": 49,
+      "scene": 9,
+      "frame_in": 6240,
+      "frame_out": 6333,
+      "seconds": 3.875,
+      "key": "K09.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Spread a crayon map on tatami",
+      "line_ja": "写真の下に、昔描いた地図があった。"
+    },
+    {
+      "beat": 50,
+      "scene": 9,
+      "frame_in": 6333,
+      "frame_out": 6475,
+      "seconds": 5.9167,
+      "key": "K09.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Trace two corners with a finger",
+      "line_ja": "家から学校までは、角を二回曲がる。"
+    },
+    {
+      "beat": 51,
+      "scene": 9,
+      "frame_in": 6475,
+      "frame_out": 6613,
+      "seconds": 5.75,
+      "key": "K09.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Stop at a third turn",
+      "line_ja": "でも地図には、三つ目の角が描いてある。"
+    },
+    {
+      "beat": 52,
+      "scene": 9,
+      "frame_in": 6613,
+      "frame_out": 6739,
+      "seconds": 5.25,
+      "key": "K09.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Follow the detour like a loop",
+      "line_ja": "赤い線が、横断歩道をぐるっと回っていた。"
+    },
+    {
+      "beat": 53,
+      "scene": 9,
+      "frame_in": 6739,
+      "frame_out": 6878,
+      "seconds": 5.7917,
+      "key": "K09.png",
+      "subject": "Hina",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Hina searches Keiko's expression",
+      "line_ja": "「この道ができた日、覚えていないの？」"
+    },
+    {
+      "beat": 54,
+      "scene": 9,
+      "frame_in": 6878,
+      "frame_out": 7020,
+      "seconds": 5.9167,
+      "key": "K09.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Match graphite to a dark water stain",
+      "line_ja": "覚えているのは、ぬれた靴下だけだった。"
+    },
+    {
+      "beat": 55,
+      "scene": 10,
+      "frame_in": 7020,
+      "frame_out": 7113,
+      "seconds": 3.875,
+      "key": "K10.png",
+      "subject": "Sora",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Reveal Sora at the window",
+      "line_ja": "廊下から、そらの数える声がした。"
+    },
+    {
+      "beat": 56,
+      "scene": 10,
+      "frame_in": 7113,
+      "frame_out": 7255,
+      "seconds": 5.9167,
+      "key": "K10.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Her eyes follow someone left to right",
+      "line_ja": "「いち、に……また最初からだ」"
+    },
+    {
+      "beat": 57,
+      "scene": 10,
+      "frame_in": 7255,
+      "frame_out": 7393,
+      "seconds": 5.75,
+      "key": "K10.png",
+      "subject": "Sora",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        1.0055,
+        0.1874,
+        1.8911
+      ],
+      "eye_to": [
+        0.7328,
+        0.1311,
+        1.7263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.15,
+      "focus_m_to": 1.88,
+      "action": "Track the red shape behind wet glass",
+      "line_ja": "向かいの塀の前を、赤い傘が通っていく。"
+    },
+    {
+      "beat": 58,
+      "scene": 10,
+      "frame_in": 7393,
+      "frame_out": 7519,
+      "seconds": 5.25,
+      "key": "K10.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Pass behind a pole and reset the figure",
+      "line_ja": "電柱を二本過ぎると、元の角に戻る。"
+    },
+    {
+      "beat": 59,
+      "scene": 10,
+      "frame_in": 7519,
+      "frame_out": 7658,
+      "seconds": 5.7917,
+      "key": "K10.png",
+      "subject": "Sora",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "A child's fingertip waits at the third pole",
+      "line_ja": "三本目まで、どうしてもたどり着けない。"
+    },
+    {
+      "beat": 60,
+      "scene": 10,
+      "frame_in": 7658,
+      "frame_out": 7800,
+      "seconds": 5.9167,
+      "key": "K10.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Answer with three gentle taps",
+      "line_ja": "そらは、窓を指で三回たたいた。"
+    },
+    {
+      "beat": 61,
+      "scene": 11,
+      "frame_in": 7800,
+      "frame_out": 7893,
+      "seconds": 3.875,
+      "key": "K11.png",
+      "subject": "Sora",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Sora slides the recorder across the table",
+      "line_ja": "「おばあちゃん、約束。音をちょうだい」"
+    },
+    {
+      "beat": 62,
+      "scene": 11,
+      "frame_in": 7893,
+      "frame_out": 8035,
+      "seconds": 5.9167,
+      "key": "K11.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Brass scissors catch soft light",
+      "line_ja": "母は裁縫箱から、小さなはさみを出した。"
+    },
+    {
+      "beat": 63,
+      "scene": 11,
+      "frame_in": 8035,
+      "frame_out": 8173,
+      "seconds": 5.75,
+      "key": "K11.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Tension the thread between two fingers",
+      "line_ja": "金色の糸を引き出して、ぴんと張った。"
+    },
+    {
+      "beat": 64,
+      "scene": 11,
+      "frame_in": 8173,
+      "frame_out": 8299,
+      "seconds": 5.25,
+      "key": "K11.png",
+      "subject": "Sora",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Close the blades at the glowing dot",
+      "line_ja": "録音の赤い光を確かめて、ひと切り。"
+    },
+    {
+      "beat": 65,
+      "scene": 11,
+      "frame_in": 8299,
+      "frame_out": 8438,
+      "seconds": 5.7917,
+      "key": "K11.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Match a closing blade to the playback key",
+      "line_ja": "カチッ。コンビニで聞いた、あの音だ。"
+    },
+    {
+      "beat": 66,
+      "scene": 11,
+      "frame_in": 8438,
+      "frame_out": 8580,
+      "seconds": 5.9167,
+      "key": "K11.png",
+      "subject": "Sora",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Child smiles at the completed list",
+      "line_ja": "「三つ目は、帰ってきた音だね」"
+    },
+    {
+      "beat": 67,
+      "scene": 12,
+      "frame_in": 8580,
+      "frame_out": 8673,
+      "seconds": 3.875,
+      "key": "K12.png",
+      "subject": "Keiko",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Circle the wooden crook",
+      "line_ja": "母は糸を、赤い傘の柄に結んだ。"
+    },
+    {
+      "beat": 68,
+      "scene": 12,
+      "frame_in": 8673,
+      "frame_out": 8815,
+      "seconds": 5.9167,
+      "key": "K12.png",
+      "subject": "Keiko",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2835,
+        -0.2564,
+        0.9887
+      ],
+      "eye_to": [
+        -0.3751,
+        -0.1946,
+        0.9284
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.06,
+      "focus_m_to": 1.02,
+      "action": "Sora follows the loop with her finger",
+      "line_ja": "「なんで結ぶの？」と、そらが聞いた。"
+    },
+    {
+      "beat": 69,
+      "scene": 12,
+      "frame_in": 8815,
+      "frame_out": 8953,
+      "seconds": 5.75,
+      "key": "K12.png",
+      "subject": "Keiko",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Keiko pulls both ends even",
+      "line_ja": "「同じ傘が二本あったら、困るでしょう」"
+    },
+    {
+      "beat": 70,
+      "scene": 12,
+      "frame_in": 8953,
+      "frame_out": 9079,
+      "seconds": 5.25,
+      "key": "K12.png",
+      "subject": "Keiko",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Leave the knot on the inside of the hook",
+      "line_ja": "「こっちが、帰ってくる方の傘」"
+    },
+    {
+      "beat": 71,
+      "scene": 12,
+      "frame_in": 9079,
+      "frame_out": 9218,
+      "seconds": 5.7917,
+      "key": "K12.png",
+      "subject": "Keiko",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "The whole family turns toward the hall",
+      "line_ja": "そのとき、玄関のベルが鳴った。"
+    },
+    {
+      "beat": 72,
+      "scene": 12,
+      "frame_in": 9218,
+      "frame_out": 9360,
+      "seconds": 5.9167,
+      "key": "K12.png",
+      "subject": "Keiko",
+      "shot": "medium reframe",
+      "lens_mm": 38,
+      "eye_from": [
+        1.0613,
+        0.4255,
+        1.9146
+      ],
+      "eye_to": [
+        0.2843,
+        0.2878,
+        1.795
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.23,
+      "focus_m_to": 1.84,
+      "action": "Keys rest beneath an empty coat peg",
+      "line_ja": "外に置いたはずの車の鍵が、そこにあった。"
+    },
+    {
+      "beat": 73,
+      "scene": 13,
+      "frame_in": 9360,
+      "frame_out": 9453,
+      "seconds": 3.875,
+      "key": "K13.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Reveal droplets on only the thread",
+      "line_ja": "傘を開く前から、糸はぬれていた。"
+    },
+    {
+      "beat": 74,
+      "scene": 13,
+      "frame_in": 9453,
+      "frame_out": 9595,
+      "seconds": 5.9167,
+      "key": "K13.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Twist a bead from the gold knot",
+      "line_ja": "しぼると、雨の匂いがした。"
+    },
+    {
+      "beat": 75,
+      "scene": 13,
+      "frame_in": 9595,
+      "frame_out": 9733,
+      "seconds": 5.75,
+      "key": "K13.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Markings appear in the bead",
+      "line_ja": "そのしずくに、白い線が映っている。"
+    },
+    {
+      "beat": 76,
+      "scene": 13,
+      "frame_in": 9733,
+      "frame_out": 9859,
+      "seconds": 5.25,
+      "key": "K13.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "A yellow cuff tugs the teal hem",
+      "line_ja": "そらが、私のコートの裾を引いた。"
+    },
+    {
+      "beat": 77,
+      "scene": 13,
+      "frame_in": 9859,
+      "frame_out": 9998,
+      "seconds": 5.7917,
+      "key": "K13.png",
+      "subject": "Hina",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Child shows both empty hands",
+      "line_ja": "「ママ、録音機がなくなってる」"
+    },
+    {
+      "beat": 78,
+      "scene": 13,
+      "frame_in": 9998,
+      "frame_out": 10140,
+      "seconds": 5.9167,
+      "key": "K13.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Focus on the parked car below",
+      "line_ja": "窓の下で、車の中がぱっと光った。"
+    },
+    {
+      "beat": 79,
+      "scene": 14,
+      "frame_in": 10140,
+      "frame_out": 10233,
+      "seconds": 3.875,
+      "key": "K14.png",
+      "subject": "Hina",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Establish the parked kei car",
+      "line_ja": "車は駐車場に止めたままだった。"
+    },
+    {
+      "beat": 80,
+      "scene": 14,
+      "frame_in": 10233,
+      "frame_out": 10375,
+      "seconds": 5.9167,
+      "key": "K14.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "The silver device lights an empty seat",
+      "line_ja": "助手席の上で、録音機が光っている。"
+    },
+    {
+      "beat": 81,
+      "scene": 14,
+      "frame_in": 10375,
+      "frame_out": 10513,
+      "seconds": 5.75,
+      "key": "K14.png",
+      "subject": "Hina",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        1.0055,
+        0.1874,
+        1.8911
+      ],
+      "eye_to": [
+        0.7328,
+        0.1311,
+        1.7263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.15,
+      "focus_m_to": 1.88,
+      "action": "Button travels without a hand",
+      "line_ja": "触っていないのに、再生が始まった。"
+    },
+    {
+      "beat": 82,
+      "scene": 14,
+      "frame_in": 10513,
+      "frame_out": 10639,
+      "seconds": 5.25,
+      "key": "K14.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Hina knows the words now",
+      "line_ja": "「白い線の手前で、立ち止まって」"
+    },
+    {
+      "beat": 83,
+      "scene": 14,
+      "frame_in": 10639,
+      "frame_out": 10778,
+      "seconds": 5.7917,
+      "key": "K14.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Mirror reveals the child's face",
+      "line_ja": "今度は、そのあとにそらの声も入っていた。"
+    },
+    {
+      "beat": 84,
+      "scene": 14,
+      "frame_in": 10778,
+      "frame_out": 10920,
+      "seconds": 5.9167,
+      "key": "K14.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Snap from the seat to the crossing outside",
+      "line_ja": "「ママ、落としちゃった。拾っていい？」"
+    },
+    {
+      "beat": 85,
+      "scene": 15,
+      "frame_in": 10920,
+      "frame_out": 11013,
+      "seconds": 3.875,
+      "key": "K15.png",
+      "subject": "Sora",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Car door reveals the wrong location",
+      "line_ja": "車を降りると、家の前ではなかった。"
+    },
+    {
+      "beat": 86,
+      "scene": 15,
+      "frame_in": 11013,
+      "frame_out": 11155,
+      "seconds": 5.9167,
+      "key": "K15.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Tilt up from stripes to red signal",
+      "line_ja": "さっきの横断歩道。信号は赤。"
+    },
+    {
+      "beat": 87,
+      "scene": 15,
+      "frame_in": 11155,
+      "frame_out": 11293,
+      "seconds": 5.75,
+      "key": "K15.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Two hands tighten at the curb",
+      "line_ja": "そらが私の手を、ぎゅっと握っている。"
+    },
+    {
+      "beat": 88,
+      "scene": 15,
+      "frame_in": 11293,
+      "frame_out": 11419,
+      "seconds": 5.25,
+      "key": "K15.png",
+      "subject": "Sora",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Child studies the familiar shop",
+      "line_ja": "「ここ、さっきも通ったよね」"
+    },
+    {
+      "beat": 89,
+      "scene": 15,
+      "frame_in": 11419,
+      "frame_out": 11558,
+      "seconds": 5.7917,
+      "key": "K15.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Find the small crescent scratched in concrete",
+      "line_ja": "右の電柱に、私の子どもの頃の落書き。"
+    },
+    {
+      "beat": 90,
+      "scene": 15,
+      "frame_in": 11558,
+      "frame_out": 11700,
+      "seconds": 5.9167,
+      "key": "K15.png",
+      "subject": "Sora",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "End on fog behind the second pole",
+      "line_ja": "そして、二本目の先には何もなかった。"
+    },
+    {
+      "beat": 91,
+      "scene": 16,
+      "frame_in": 11700,
+      "frame_out": 11793,
+      "seconds": 3.875,
+      "key": "K16.png",
+      "subject": "Hina54",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "The canopy lifts clear of the face",
+      "line_ja": "向こうにいた人が、傘を持ち上げた。"
+    },
+    {
+      "beat": 92,
+      "scene": 16,
+      "frame_in": 11793,
+      "frame_out": 11935,
+      "seconds": 5.9167,
+      "key": "K16.png",
+      "subject": "Hina54",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2835,
+        -0.2564,
+        0.9887
+      ],
+      "eye_to": [
+        -0.3751,
+        -0.1946,
+        0.9284
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.06,
+      "focus_m_to": 1.02,
+      "action": "Hold on the silver temple",
+      "line_ja": "初めて、顔がはっきり見えた。"
+    },
+    {
+      "beat": 93,
+      "scene": 16,
+      "frame_in": 11935,
+      "frame_out": 12073,
+      "seconds": 5.75,
+      "key": "K16.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Find the mole and wet eyelashes",
+      "line_ja": "左目の下のほくろまで、私と同じ。"
+    },
+    {
+      "beat": 94,
+      "scene": 16,
+      "frame_in": 12073,
+      "frame_out": 12199,
+      "seconds": 5.25,
+      "key": "K16.png",
+      "subject": "Hina54",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "The older woman's left palm rises",
+      "line_ja": "あの人は、手のひらをこちらに向けた。"
+    },
+    {
+      "beat": 95,
+      "scene": 16,
+      "frame_in": 12199,
+      "frame_out": 12338,
+      "seconds": 5.7917,
+      "key": "K16.png",
+      "subject": "Hina54",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Count down slowly from five",
+      "line_ja": "指を一本、また一本と折っていく。"
+    },
+    {
+      "beat": 96,
+      "scene": 16,
+      "frame_in": 12338,
+      "frame_out": 12480,
+      "seconds": 5.9167,
+      "key": "K16.png",
+      "subject": "Hina54",
+      "shot": "medium reframe",
+      "lens_mm": 38,
+      "eye_from": [
+        1.0613,
+        0.4255,
+        1.9146
+      ],
+      "eye_to": [
+        0.2843,
+        0.2878,
+        1.795
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.23,
+      "focus_m_to": 1.84,
+      "action": "Pinky folds and the scene becomes still",
+      "line_ja": "最後の一本で、雨の音が消えた。"
+    },
+    {
+      "beat": 97,
+      "scene": 17,
+      "frame_in": 12480,
+      "frame_out": 12573,
+      "seconds": 3.875,
+      "key": "K17.png",
+      "subject": "Sora",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Silver drops from a loose pocket",
+      "line_ja": "そらのポケットから、録音機が滑り落ちた。"
+    },
+    {
+      "beat": 98,
+      "scene": 17,
+      "frame_in": 12573,
+      "frame_out": 12715,
+      "seconds": 5.9167,
+      "key": "K17.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Follow a single bounce onto wet paint",
+      "line_ja": "一度跳ねて、白い線の上に止まった。"
+    },
+    {
+      "beat": 99,
+      "scene": 17,
+      "frame_in": 12715,
+      "frame_out": 12853,
+      "seconds": 5.75,
+      "key": "K17.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Echo the recording with the child's lips",
+      "line_ja": "「ママ、落としちゃった。拾っていい？」"
+    },
+    {
+      "beat": 100,
+      "scene": 17,
+      "frame_in": 12853,
+      "frame_out": 12979,
+      "seconds": 5.25,
+      "key": "K17.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Hina takes one sharp breath",
+      "line_ja": "あのときの録音が、今に追いついた。"
+    },
+    {
+      "beat": 101,
+      "scene": 17,
+      "frame_in": 12979,
+      "frame_out": 13118,
+      "seconds": 5.7917,
+      "key": "K17.png",
+      "subject": "Sora",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Boot hangs just over the curb",
+      "line_ja": "そらの長靴が、縁石から少し浮いた。"
+    },
+    {
+      "beat": 102,
+      "scene": 17,
+      "frame_in": 13118,
+      "frame_out": 13260,
+      "seconds": 5.9167,
+      "key": "K17.png",
+      "subject": "Sora",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Open Hina's mouth then hold",
+      "line_ja": "私は、そらの名前を呼ぼうとした。"
+    },
+    {
+      "beat": 103,
+      "scene": 18,
+      "frame_in": 13260,
+      "frame_out": 13353,
+      "seconds": 3.875,
+      "key": "K18.png",
+      "subject": "Hina",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Match the first drop against metal",
+      "line_ja": "先に聞こえたのは、学校の雨どいだった。"
+    },
+    {
+      "beat": 104,
+      "scene": 18,
+      "frame_in": 13353,
+      "frame_out": 13495,
+      "seconds": 5.9167,
+      "key": "K18.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "A plastic sleeve lifts in a gust",
+      "line_ja": "次に、コンビニの袋が鳴った。"
+    },
+    {
+      "beat": 105,
+      "scene": 18,
+      "frame_in": 13495,
+      "frame_out": 13633,
+      "seconds": 5.75,
+      "key": "K18.png",
+      "subject": "Hina",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        1.0055,
+        0.1874,
+        1.8911
+      ],
+      "eye_to": [
+        0.7328,
+        0.1311,
+        1.7263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.15,
+      "focus_m_to": 1.88,
+      "action": "Gold thread on the hook snaps taut",
+      "line_ja": "最後に、母のはさみが鳴った。"
+    },
+    {
+      "beat": 106,
+      "scene": 18,
+      "frame_in": 13633,
+      "frame_out": 13759,
+      "seconds": 5.25,
+      "key": "K18.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Pull the child firmly back from the edge",
+      "line_ja": "その一瞬で、そらを抱き寄せた。"
+    },
+    {
+      "beat": 107,
+      "scene": 18,
+      "frame_in": 13759,
+      "frame_out": 13898,
+      "seconds": 5.7917,
+      "key": "K18.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "The tyre spray wipes the frame",
+      "line_ja": "車の水しぶきが、背中をたたいた。"
+    },
+    {
+      "beat": 108,
+      "scene": 18,
+      "frame_in": 13898,
+      "frame_out": 14040,
+      "seconds": 5.9167,
+      "key": "K18.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Return to a tight embrace",
+      "line_ja": "抱いた腕の中で、小さな声がした。"
+    },
+    {
+      "beat": 109,
+      "scene": 19,
+      "frame_in": 14040,
+      "frame_out": 14133,
+      "seconds": 3.875,
+      "key": "K19.png",
+      "subject": "Sora",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Child lifts her cheek from the coat",
+      "line_ja": "「ママ。もう一つ、いい音がした」"
+    },
+    {
+      "beat": 110,
+      "scene": 19,
+      "frame_in": 14133,
+      "frame_out": 14275,
+      "seconds": 5.9167,
+      "key": "K19.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "She points at her mother's chest",
+      "line_ja": "「雨の音？」「ううん、ここ」"
+    },
+    {
+      "beat": 111,
+      "scene": 19,
+      "frame_in": 14275,
+      "frame_out": 14413,
+      "seconds": 5.75,
+      "key": "K19.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Her head settles against the brass toggle",
+      "line_ja": "そらは、私の胸に耳を当てた。"
+    },
+    {
+      "beat": 112,
+      "scene": 19,
+      "frame_in": 14413,
+      "frame_out": 14539,
+      "seconds": 5.25,
+      "key": "K19.png",
+      "subject": "Sora",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Mother's breath moves the coat",
+      "line_ja": "心臓が、はさみよりも速く鳴っていた。"
+    },
+    {
+      "beat": 113,
+      "scene": 19,
+      "frame_in": 14539,
+      "frame_out": 14678,
+      "seconds": 5.7917,
+      "key": "K19.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Reveal the recorder beside the safe foot",
+      "line_ja": "縁石の内側に、録音機が戻っていた。"
+    },
+    {
+      "beat": 114,
+      "scene": 19,
+      "frame_in": 14678,
+      "frame_out": 14820,
+      "seconds": 5.9167,
+      "key": "K19.png",
+      "subject": "Sora",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Follow gold fiber round the speaker",
+      "line_ja": "ほどけた金色の糸が、巻きついていた。"
+    },
+    {
+      "beat": 115,
+      "scene": 20,
+      "frame_in": 14820,
+      "frame_out": 14913,
+      "seconds": 3.875,
+      "key": "K20.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Pick up the device with a shaking hand",
+      "line_ja": "私は録音機を拾って、赤いボタンを押した。"
+    },
+    {
+      "beat": 116,
+      "scene": 20,
+      "frame_in": 14913,
+      "frame_out": 15055,
+      "seconds": 5.9167,
+      "key": "K20.png",
+      "subject": "Hina",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2835,
+        -0.2564,
+        0.9887
+      ],
+      "eye_to": [
+        -0.3751,
+        -0.1946,
+        0.9284
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.06,
+      "focus_m_to": 1.02,
+      "action": "Reveal a distant yellow sleeve",
+      "line_ja": "向こう岸に、さっきの私たちが見える。"
+    },
+    {
+      "beat": 117,
+      "scene": 20,
+      "frame_in": 15055,
+      "frame_out": 15193,
+      "seconds": 5.75,
+      "key": "K20.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Younger mother and child approach far curb",
+      "line_ja": "まだ何も知らず、楽しそうに笑っている。"
+    },
+    {
+      "beat": 118,
+      "scene": 20,
+      "frame_in": 15193,
+      "frame_out": 15319,
+      "seconds": 5.25,
+      "key": "K20.png",
+      "subject": "Hina",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Bring the silver microphone to her lips",
+      "line_ja": "いちばん短く、いちばん確かな言葉を選んだ。"
+    },
+    {
+      "beat": 119,
+      "scene": 20,
+      "frame_in": 15319,
+      "frame_out": 15458,
+      "seconds": 5.7917,
+      "key": "K20.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Deliver the warning from earlier",
+      "line_ja": "「白い線の手前で、立ち止まって」"
+    },
+    {
+      "beat": 120,
+      "scene": 20,
+      "frame_in": 15458,
+      "frame_out": 15600,
+      "seconds": 5.9167,
+      "key": "K20.png",
+      "subject": "Hina",
+      "shot": "medium reframe",
+      "lens_mm": 38,
+      "eye_from": [
+        1.0613,
+        0.4255,
+        1.9146
+      ],
+      "eye_to": [
+        0.2843,
+        0.2878,
+        1.795
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.23,
+      "focus_m_to": 1.84,
+      "action": "Reverse to a searching glance",
+      "line_ja": "向こうの私が、不思議そうに顔を上げた。"
+    },
+    {
+      "beat": 121,
+      "scene": 21,
+      "frame_in": 15600,
+      "frame_out": 15693,
+      "seconds": 3.875,
+      "key": "K21.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Sora's fingers move toward the crescent",
+      "line_ja": "そらが、私の左の髪に触れた。"
+    },
+    {
+      "beat": 122,
+      "scene": 21,
+      "frame_in": 15693,
+      "frame_out": 15835,
+      "seconds": 5.9167,
+      "key": "K21.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Light catches one silver strand",
+      "line_ja": "「ママ、ここだけ白いよ」"
+    },
+    {
+      "beat": 123,
+      "scene": 21,
+      "frame_in": 15835,
+      "frame_out": 15973,
+      "seconds": 5.75,
+      "key": "K21.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Find peace in a fading reflection",
+      "line_ja": "雨粒の中の人は、もう泣いていなかった。"
+    },
+    {
+      "beat": 124,
+      "scene": 21,
+      "frame_in": 15973,
+      "frame_out": 16099,
+      "seconds": 5.25,
+      "key": "K21.png",
+      "subject": "Hina",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Bring the warning back on a whisper",
+      "line_ja": "「三つ目の音を、忘れないで」"
+    },
+    {
+      "beat": 125,
+      "scene": 21,
+      "frame_in": 16099,
+      "frame_out": 16238,
+      "seconds": 5.7917,
+      "key": "K21.png",
+      "subject": "Hina",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Soft porch light appears through the mist",
+      "line_ja": "顔を上げると、家の明かりが見えた。"
+    },
+    {
+      "beat": 126,
+      "scene": 21,
+      "frame_in": 16238,
+      "frame_out": 16380,
+      "seconds": 5.9167,
+      "key": "K21.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "Build a warm outline in the doorway",
+      "line_ja": "母が、いつもの玄関で待っていた。"
+    },
+    {
+      "beat": 127,
+      "scene": 22,
+      "frame_in": 16380,
+      "frame_out": 16473,
+      "seconds": 3.875,
+      "key": "K22.png",
+      "subject": "Hina54",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "Match cut on Hina's face at age 54",
+      "line_ja": "あれから二十年、同じ道を歩いた。"
+    },
+    {
+      "beat": 128,
+      "scene": 22,
+      "frame_in": 16473,
+      "frame_out": 16615,
+      "seconds": 5.9167,
+      "key": "K22.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Trace the same streak under the pin",
+      "line_ja": "今では、白い髪の方が目立つ。"
+    },
+    {
+      "beat": 129,
+      "scene": 22,
+      "frame_in": 16615,
+      "frame_out": 16753,
+      "seconds": 5.75,
+      "key": "K22.png",
+      "subject": "Hina54",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        1.0055,
+        0.1874,
+        1.8911
+      ],
+      "eye_to": [
+        0.7328,
+        0.1311,
+        1.7263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.15,
+      "focus_m_to": 1.88,
+      "action": "Recorder rests in a worn leather case",
+      "line_ja": "そらは大人になって、音を録る仕事をしている。"
+    },
+    {
+      "beat": 130,
+      "scene": 22,
+      "frame_in": 16753,
+      "frame_out": 16879,
+      "seconds": 5.25,
+      "key": "K22.png",
+      "subject": "Hina54",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "A paper parcel slides into view",
+      "line_ja": "今年の誕生日に、小さな箱が届いた。"
+    },
+    {
+      "beat": 131,
+      "scene": 22,
+      "frame_in": 16879,
+      "frame_out": 17018,
+      "seconds": 5.7917,
+      "key": "K22.png",
+      "subject": "Hina54",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Unfold cloth to reveal the old pair",
+      "line_ja": "中には、あの赤い傘と、一本の録音。"
+    },
+    {
+      "beat": 132,
+      "scene": 22,
+      "frame_in": 17018,
+      "frame_out": 17160,
+      "seconds": 5.9167,
+      "key": "K22.png",
+      "subject": "Hina54",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Hold a joyful tear in profile",
+      "line_ja": "「ママ、四つ目の音も入れといたよ」"
+    },
+    {
+      "beat": 133,
+      "scene": 23,
+      "frame_in": 17160,
+      "frame_out": 17253,
+      "seconds": 3.875,
+      "key": "K23.png",
+      "subject": "Hina54",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Vermilion canopy unfurls at the crossing",
+      "line_ja": "久しぶりに、雨の中で傘を開いた。"
+    },
+    {
+      "beat": 134,
+      "scene": 23,
+      "frame_in": 17253,
+      "frame_out": 17395,
+      "seconds": 5.9167,
+      "key": "K23.png",
+      "subject": "Hina54",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.4171,
+        0.0236,
+        1.2837
+      ],
+      "eye_to": [
+        0.2384,
+        0.0436,
+        1.2263
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.35,
+      "focus_m_to": 1.25,
+      "action": "Two quick shifts of her gaze",
+      "line_ja": "学校の鐘みたいな音。風で鳴る袋。"
+    },
+    {
+      "beat": 135,
+      "scene": 23,
+      "frame_in": 17395,
+      "frame_out": 17533,
+      "seconds": 5.75,
+      "key": "K23.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Hand rises to her own chest",
+      "line_ja": "母のはさみ。それから、私の心臓。"
+    },
+    {
+      "beat": 136,
+      "scene": 23,
+      "frame_in": 17533,
+      "frame_out": 17659,
+      "seconds": 5.25,
+      "key": "K23.png",
+      "subject": "Hina54",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5794,
+        0.0311,
+        1.6828
+      ],
+      "eye_to": [
+        -0.1859,
+        0.0621,
+        1.7692
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.78,
+      "focus_m_to": 1.78,
+      "action": "A yellow figure resolves out of rain",
+      "line_ja": "向こうの歩道に、黄色いコートの女の子。"
+    },
+    {
+      "beat": 137,
+      "scene": 23,
+      "frame_in": 17659,
+      "frame_out": 17798,
+      "seconds": 5.7917,
+      "key": "K23.png",
+      "subject": "Hina54",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "eye_to": [
+        0.2423,
+        0.0,
+        1.2467
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.27,
+      "focus_m_to": 1.27,
+      "action": "Her leading foot returns to the curb",
+      "line_ja": "走って行きたかった。でも、ここで待つ。"
+    },
+    {
+      "beat": 138,
+      "scene": 23,
+      "frame_in": 17798,
+      "frame_out": 17940,
+      "seconds": 5.9167,
+      "key": "K23.png",
+      "subject": "Hina54",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.083,
+        -0.0415,
+        1.1864
+      ],
+      "eye_to": [
+        -0.0941,
+        0.0,
+        1.0759
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.19,
+      "focus_m_to": 1.08,
+      "action": "Turn the free palm toward her younger self",
+      "line_ja": "私が覚えている、あの手の形を作った。"
+    },
+    {
+      "beat": 139,
+      "scene": 24,
+      "frame_in": 17940,
+      "frame_out": 18033,
+      "seconds": 3.875,
+      "key": "K24.png",
+      "subject": "Hina54",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4881,
+        0.2316,
+        1.8216
+      ],
+      "eye_to": [
+        1.0538,
+        0.7873,
+        3.2434
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.9,
+      "focus_m_to": 3.5,
+      "action": "First two fingers fold against the rain",
+      "line_ja": "一つ、二つ。ゆっくり指を折った。"
+    },
+    {
+      "beat": 140,
+      "scene": 24,
+      "frame_in": 18033,
+      "frame_out": 18175,
+      "seconds": 5.9167,
+      "key": "K24.png",
+      "subject": "Hina54",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2835,
+        -0.2564,
+        0.9887
+      ],
+      "eye_to": [
+        -0.3751,
+        -0.1946,
+        0.9284
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.06,
+      "focus_m_to": 1.02,
+      "action": "The golden fiber rises into the air",
+      "line_ja": "三つ目で、金の糸がふわりと浮いた。"
+    },
+    {
+      "beat": 141,
+      "scene": 24,
+      "frame_in": 18175,
+      "frame_out": 18313,
+      "seconds": 5.75,
+      "key": "K24.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.169,
+        0.2441,
+        0.7321
+      ],
+      "eye_to": [
+        0.0995,
+        0.1351,
+        0.628
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.79,
+      "focus_m_to": 0.65,
+      "action": "Hold the safe embrace beyond her shoulder",
+      "line_ja": "四つ目で、向こうの私がそらを抱きしめた。"
+    },
+    {
+      "beat": 142,
+      "scene": 24,
+      "frame_in": 18313,
+      "frame_out": 18439,
+      "seconds": 5.25,
+      "key": "K24.png",
+      "subject": "Hina54",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0634,
+        0.771,
+        0.5162
+      ],
+      "eye_to": [
+        0.0842,
+        0.6979,
+        0.3143
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.93,
+      "focus_m_to": 0.77,
+      "action": "Tear reaches the corner of her mouth",
+      "line_ja": "間に合った。今度は、私が泣く番だ。"
+    },
+    {
+      "beat": 143,
+      "scene": 24,
+      "frame_in": 18439,
+      "frame_out": 18578,
+      "seconds": 5.7917,
+      "key": "K24.png",
+      "subject": "Hina54",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2706,
+        0.0586,
+        1.0852
+      ],
+      "eye_to": [
+        -0.1155,
+        0.0145,
+        0.8218
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.12,
+      "focus_m_to": 0.83,
+      "action": "Transfer focus from face to canopy drop",
+      "line_ja": "傘の縁から、しずくが一つ落ちていく。"
+    },
+    {
+      "beat": 144,
+      "scene": 24,
+      "frame_in": 18578,
+      "frame_out": 18720,
+      "seconds": 5.9167,
+      "key": "K24.png",
+      "subject": "Hina54",
+      "shot": "medium reframe",
+      "lens_mm": 38,
+      "eye_from": [
+        1.0613,
+        0.4255,
+        1.9146
+      ],
+      "eye_to": [
+        0.2843,
+        0.2878,
+        1.795
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 2.23,
+      "focus_m_to": 1.84,
+      "action": "The raindrop fills the lens and returns to the first frame",
+      "line_ja": "その小さな丸い窓の向こうに、昔の私がいた。"
+    }
+  ]
+}
