@@ -1,0 +1,523 @@
+{
+  "id": "B01",
+  "title": "A warm hollow • 空の布団が、息をした。",
+  "fps": 24,
+  "ratio": "9:16",
+  "gate_height_mm": 24,
+  "origin": "active feature specified by action, local coordinates, metres, aim at [0,0,0]",
+  "shots": [
+    {
+      "beat": 1,
+      "scene": 1,
+      "frame_in": 0,
+      "frame_out": 54,
+      "seconds": 2.25,
+      "key": "OPEN.png",
+      "subject": "Sora",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "One deep impossible rise of the quilt",
+      "line_ja": "空の布団が、息をした。"
+    },
+    {
+      "beat": 2,
+      "scene": 1,
+      "frame_in": 54,
+      "frame_out": 138,
+      "seconds": 3.5,
+      "key": "K01.png",
+      "subject": "Sora",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2466,
+        -0.2231,
+        0.8601
+      ],
+      "eye_to": [
+        -0.3263,
+        -0.1693,
+        0.8077
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.922,
+      "focus_m_to": 0.887,
+      "action": "Keep Sora’s chin and crest in shot",
+      "line_ja": "すうっと膨らんで、ゆっくり沈む。"
+    },
+    {
+      "beat": 3,
+      "scene": 1,
+      "frame_in": 138,
+      "frame_out": 240,
+      "seconds": 4.25,
+      "key": "K01.png",
+      "subject": "Sora",
+      "shot": "Dutch CU",
+      "lens_mm": 48,
+      "eye_from": [
+        -0.1324,
+        0.0569,
+        1.0779
+      ],
+      "eye_to": [
+        -0.0446,
+        -0.0298,
+        0.8509
+      ],
+      "roll_from": -7,
+      "roll_to": -7,
+      "focus_m_from": 1.087,
+      "focus_m_to": 0.853,
+      "action": "Peek through the opening at empty tatami",
+      "line_ja": "そらは、中をのぞいた。誰もいない。"
+    },
+    {
+      "beat": 4,
+      "scene": 2,
+      "frame_in": 240,
+      "frame_out": 305,
+      "seconds": 2.7083,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0551,
+        0.6708,
+        0.4491
+      ],
+      "eye_to": [
+        0.0733,
+        0.6071,
+        0.2735
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.809,
+      "focus_m_to": 0.67,
+      "action": "Palm lands beside gold stars",
+      "line_ja": "ここだけ、あったかい。"
+    },
+    {
+      "beat": 5,
+      "scene": 2,
+      "frame_in": 305,
+      "frame_out": 390,
+      "seconds": 3.5417,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Let fingers move with the pulse",
+      "line_ja": "手を置くと、鼓動まで伝わってくる。"
+    },
+    {
+      "beat": 6,
+      "scene": 2,
+      "frame_in": 390,
+      "frame_out": 480,
+      "seconds": 3.75,
+      "key": "K02.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Sora glances toward the chair",
+      "line_ja": "そのリズム、どこかで聞いた。"
+    },
+    {
+      "beat": 7,
+      "scene": 3,
+      "frame_in": 480,
+      "frame_out": 554,
+      "seconds": 3.0833,
+      "key": "K03.png",
+      "subject": "Keiko",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        0.8748,
+        0.163,
+        1.6453
+      ],
+      "eye_to": [
+        0.6375,
+        0.1141,
+        1.5019
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.87,
+      "focus_m_to": 1.636,
+      "action": "Cut to Keiko breathing in sleep",
+      "line_ja": "おばあちゃんだ。"
+    },
+    {
+      "beat": 8,
+      "scene": 3,
+      "frame_in": 554,
+      "frame_out": 636,
+      "seconds": 3.4167,
+      "key": "K03.png",
+      "subject": "Keiko",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Match Keiko’s shoulders on inhale",
+      "line_ja": "椅子で眠ってる。胸が上下するたび、"
+    },
+    {
+      "beat": 9,
+      "scene": 3,
+      "frame_in": 636,
+      "frame_out": 720,
+      "seconds": 3.5,
+      "key": "K03.png",
+      "subject": "Keiko",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "eye_to": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.105,
+      "focus_m_to": 1.105,
+      "action": "Match back to the moving quilt",
+      "line_ja": "布団も、同じだけ膨らんだ。"
+    },
+    {
+      "beat": 10,
+      "scene": 4,
+      "frame_in": 720,
+      "frame_out": 775,
+      "seconds": 2.2917,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "eye_to": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.105,
+      "focus_m_to": 1.105,
+      "action": "Freeze on Sora’s listening face",
+      "line_ja": "急に、音が止まった。"
+    },
+    {
+      "beat": 11,
+      "scene": 4,
+      "frame_in": 775,
+      "frame_out": 873,
+      "seconds": 4.0833,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Her ear touches the stitched line",
+      "line_ja": "「おばあちゃん？」耳を当てたら、"
+    },
+    {
+      "beat": 12,
+      "scene": 4,
+      "frame_in": 873,
+      "frame_out": 960,
+      "seconds": 3.625,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "One little bounce breaks the stillness",
+      "line_ja": "布団の中から、小さなくしゃみ。"
+    },
+    {
+      "beat": 13,
+      "scene": 5,
+      "frame_in": 960,
+      "frame_out": 1030,
+      "seconds": 2.9167,
+      "key": "K05.png",
+      "subject": "Keiko",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Keiko’s glasses slip on the sneeze",
+      "line_ja": "椅子でも、同じくしゃみ。"
+    },
+    {
+      "beat": 14,
+      "scene": 5,
+      "frame_in": 1030,
+      "frame_out": 1113,
+      "seconds": 3.4583,
+      "key": "K05.png",
+      "subject": "Keiko",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5041,
+        0.027,
+        1.464
+      ],
+      "eye_to": [
+        -0.1618,
+        0.054,
+        1.5392
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.549,
+      "focus_m_to": 1.549,
+      "action": "Keiko lifts the corner and smiles",
+      "line_ja": "「ごめんね。先に夢だけ寝かせたの」"
+    },
+    {
+      "beat": 15,
+      "scene": 5,
+      "frame_in": 1113,
+      "frame_out": 1200,
+      "seconds": 3.625,
+      "key": "K05.png",
+      "subject": "Keiko",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.0722,
+        -0.0361,
+        1.0321
+      ],
+      "eye_to": [
+        -0.0819,
+        0.0,
+        0.936
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.035,
+      "focus_m_to": 0.94,
+      "action": "Tuck the girl in beneath the stars",
+      "line_ja": "二人で笑って、布団に入った。"
+    },
+    {
+      "beat": 16,
+      "scene": 6,
+      "frame_in": 1200,
+      "frame_out": 1279,
+      "seconds": 3.2917,
+      "key": "K06.png",
+      "subject": "Sora",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4246,
+        0.2015,
+        1.5848
+      ],
+      "eye_to": [
+        0.9168,
+        0.685,
+        2.8217
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.653,
+      "focus_m_to": 3.045,
+      "action": "Find the second mattress behind them",
+      "line_ja": "その隣に、もう一組。"
+    },
+    {
+      "beat": 17,
+      "scene": 6,
+      "frame_in": 1279,
+      "frame_out": 1361,
+      "seconds": 3.4167,
+      "key": "K06.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Eyes move first, then chin",
+      "line_ja": "「ねえ、あれは誰の夢？」"
+    },
+    {
+      "beat": 18,
+      "scene": 6,
+      "frame_in": 1361,
+      "frame_out": 1440,
+      "seconds": 3.2917,
+      "key": "K06.png",
+      "subject": "Sora",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2466,
+        -0.2231,
+        0.8601
+      ],
+      "eye_to": [
+        -0.3263,
+        -0.1693,
+        0.8077
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.922,
+      "focus_m_to": 0.887,
+      "action": "Let the far quilt begin to rise",
+      "line_ja": "二人とも、まだ起きてるのに。"
+    },
+    {
+      "beat": 19,
+      "scene": 7,
+      "frame_in": 1440,
+      "frame_out": 1488,
+      "seconds": 2,
+      "key": "OPEN.png",
+      "subject": "Sora",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.974,
+      "action": "Return to first pose. Hold hook space clean.",
+      "line_ja": ""
+    }
+  ]
+}

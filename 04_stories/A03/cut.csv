@@ -1,0 +1,20 @@
+﻿beat,scene,frame_in,frame_out,seconds,key,subject,shot,lens_mm,eye_from,eye_to,roll_from,roll_to,focus_m_from,focus_m_to,action,line_ja
+1,1,0,54,2.25,OPEN.png,Hina,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,Both ages align in the monitor,明日の私が、玄関にいる。
+2,1,54,138,3.5,K01.png,Hina,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Trace the silver streak with an eye move,今の私より、ずっと年を取ってる。
+3,1,138,240,4.25,K01.png,Hina,CU hold,60,"[0.2108, 0.0, 1.0846]","[0.2108, 0.0, 1.0846]",0,0,1.105,1.105,Hold her pleading eyes and the red arc,「明日も、ここに来るの」と言った。
+4,2,240,305,2.7083,K02.png,canopy,Dutch CU,48,"[-0.1324, 0.0569, 1.0779]","[-0.0446, -0.0298, 0.8509]",-7,-7,1.087,0.853,Round view through the peephole,のぞき穴からは、傘しか見えない。
+5,2,305,390,3.5417,K02.png,canopy,high insert,60,"[0.0551, 0.6708, 0.4491]","[0.0733, 0.6071, 0.2735]",0,0,0.809,0.67,Tilt down to the gap under the hook,地面から、少し浮いている。
+6,2,390,480,3.75,K02.png,canopy,OTS reveal,42,"[0.8748, 0.163, 1.6453]","[0.6375, 0.1141, 1.5019]",0,0,1.87,1.636,Keiko enters foreground and interrupts,鍵を開けようとしたら、母が止めた。
+7,3,480,554,3.0833,K03.png,Keiko,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,Follow the grandmother's palm,「その鍵、まだある？」
+8,3,554,636,3.4167,K03.png,Keiko,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,See red thread across Keiko's skin,母が見せたのは、赤い糸のついた合鍵。
+9,3,636,720,3.5,K03.png,Keiko,CU settle,58,"[-0.0722, -0.0361, 1.0321]","[-0.0819, 0.0, 0.936]",0,0,1.035,0.94,Hina recognises a notch near the bow,私が子どもの頃、なくしたはずの鍵だ。
+10,4,720,775,2.2917,K04.png,Hina54,low CU,45,"[-0.2466, -0.2231, 0.8601]","[-0.3263, -0.1693, 0.8077]",0,0,0.922,0.887,Play older Hina’s lips through the wet panel,「入れてほしいんじゃない」
+11,4,775,873,4.0833,K04.png,Hina54,CU drift,65,"[0.3629, 0.0205, 1.1168]","[0.2074, 0.038, 1.0669]",0,0,1.175,1.087,Track her palm down the glass,「その鍵を、私から隠して」
+12,4,873,960,3.625,K04.png,Hina54,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Fingers peel away one by one,女の人が、ドアから手を離した。
+13,5,960,1030,2.9167,K05.png,Hina,wide pull,30,"[0.4246, 0.2015, 1.5848]","[0.9168, 0.685, 2.8217]",0,0,1.653,3.045,Rack past the doorstep to the empty garden,玄関を開けると、誰もいない。
+14,5,1030,1113,3.4583,K05.png,Hina,high insert,60,"[0.0551, 0.6708, 0.4491]","[0.0733, 0.6071, 0.2735]",0,0,0.809,0.67,Reveal two keys hanging on one thread,手の中の鍵が、二本になってた。
+15,5,1113,1200,3.625,K05.png,Hina,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Glint along the new key without legible marks,一本だけ、明日の日付が刻んである。
+16,6,1200,1279,3.2917,K06.png,Hina54,CU drift,65,"[0.3629, 0.0205, 1.1168]","[0.2074, 0.038, 1.0669]",0,0,1.175,1.087,Time cut to silver at the temple,二十年たって、やっと分かった。
+17,6,1279,1361,3.4167,K06.png,Hina54,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.1005, 0.0126, 0.715]",0,0,0.974,0.722,Frame her outside with a red canopy,毎晩、あの家に帰る夢を見る。
+18,6,1361,1440,3.2917,K06.png,Hina54,ECU insert,80,"[0.147, 0.2124, 0.6369]","[0.0865, 0.1176, 0.5463]",0,0,0.687,0.566,Index finger closes the button travel,ベルを押すと、昔の私が出る。
+19,7,1440,1488,2,OPEN.png,Hina,CU push,50,"[-0.2354, 0.051, 0.9442]","[-0.2354, 0.051, 0.9442]",0,0,0.974,0.974,Return to first pose. Hold hook space clean.,

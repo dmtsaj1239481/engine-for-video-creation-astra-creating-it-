@@ -1,0 +1,523 @@
+{
+  "id": "A01",
+  "title": "Rain in reverse • 雨が、上へ降る。",
+  "fps": 24,
+  "ratio": "9:16",
+  "gate_height_mm": 24,
+  "origin": "active feature specified by action, local coordinates, metres, aim at [0,0,0]",
+  "shots": [
+    {
+      "beat": 1,
+      "scene": 1,
+      "frame_in": 0,
+      "frame_out": 54,
+      "seconds": 2.25,
+      "key": "OPEN.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Show the impossible rise in Hina’s eye line",
+      "line_ja": "雨が、上へ降ってる。"
+    },
+    {
+      "beat": 2,
+      "scene": 1,
+      "frame_in": 54,
+      "frame_out": 138,
+      "seconds": 3.5,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Follow a bead to the seam",
+      "line_ja": "私の傘の下だけ、雨粒が空へ戻っていく。"
+    },
+    {
+      "beat": 3,
+      "scene": 1,
+      "frame_in": 138,
+      "frame_out": 240,
+      "seconds": 4.25,
+      "key": "K01.png",
+      "subject": "Hina",
+      "shot": "OTS reveal",
+      "lens_mm": 42,
+      "eye_from": [
+        0.8748,
+        0.163,
+        1.6453
+      ],
+      "eye_to": [
+        0.6375,
+        0.1141,
+        1.5019
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.87,
+      "focus_m_to": 1.636,
+      "action": "Rack through the drops to the opposite curb",
+      "line_ja": "信号の向こうで、誰かが手を上げた。"
+    },
+    {
+      "beat": 4,
+      "scene": 2,
+      "frame_in": 240,
+      "frame_out": 305,
+      "seconds": 2.7083,
+      "key": "K02.png",
+      "subject": "Hina54",
+      "shot": "low CU",
+      "lens_mm": 45,
+      "eye_from": [
+        -0.2466,
+        -0.2231,
+        0.8601
+      ],
+      "eye_to": [
+        -0.3263,
+        -0.1693,
+        0.8077
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.922,
+      "focus_m_to": 0.887,
+      "action": "Find the silver hair under red",
+      "line_ja": "あの人、私だ。"
+    },
+    {
+      "beat": 5,
+      "scene": 2,
+      "frame_in": 305,
+      "frame_out": 390,
+      "seconds": 3.5417,
+      "key": "K02.png",
+      "subject": "Hina54",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Hold on the older woman's open palm",
+      "line_ja": "年を取った私が、必死で何か叫んでる。"
+    },
+    {
+      "beat": 6,
+      "scene": 2,
+      "frame_in": 390,
+      "frame_out": 480,
+      "seconds": 3.75,
+      "key": "K02.png",
+      "subject": "Hina54",
+      "shot": "CU hold",
+      "lens_mm": 60,
+      "eye_from": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "eye_to": [
+        0.2108,
+        0.0,
+        1.0846
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.105,
+      "focus_m_to": 1.105,
+      "action": "Push to her mouth and let it go silent",
+      "line_ja": "でも、雨の音しか聞こえない。"
+    },
+    {
+      "beat": 7,
+      "scene": 3,
+      "frame_in": 480,
+      "frame_out": 554,
+      "seconds": 3.0833,
+      "key": "K03.png",
+      "subject": "Hina",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Cut on the crescent glint",
+      "line_ja": "同じ、月のピン。"
+    },
+    {
+      "beat": 8,
+      "scene": 3,
+      "frame_in": 554,
+      "frame_out": 636,
+      "seconds": 3.4167,
+      "key": "K03.png",
+      "subject": "Hina",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Hina’s fingers graze the clip",
+      "line_ja": "触ったとたん、ぽろっと落ちて、"
+    },
+    {
+      "beat": 9,
+      "scene": 3,
+      "frame_in": 636,
+      "frame_out": 720,
+      "seconds": 3.5,
+      "key": "K03.png",
+      "subject": "Hina",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0551,
+        0.6708,
+        0.4491
+      ],
+      "eye_to": [
+        0.0733,
+        0.6071,
+        0.2735
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.809,
+      "focus_m_to": 0.67,
+      "action": "Tilt to brass between wet road markings",
+      "line_ja": "白い線の上で止まった。"
+    },
+    {
+      "beat": 10,
+      "scene": 4,
+      "frame_in": 720,
+      "frame_out": 775,
+      "seconds": 2.2917,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "MCU track",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.5041,
+        0.027,
+        1.464
+      ],
+      "eye_to": [
+        -0.1618,
+        0.054,
+        1.5392
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.549,
+      "focus_m_to": 1.549,
+      "action": "Whip to Sora's leading shoulder",
+      "line_ja": "「ママ、拾うよ！」"
+    },
+    {
+      "beat": 11,
+      "scene": 4,
+      "frame_in": 775,
+      "frame_out": 873,
+      "seconds": 4.0833,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Stop the child at the curb by her sleeve",
+      "line_ja": "そらの袖を、思いきりつかんだ。"
+    },
+    {
+      "beat": 12,
+      "scene": 4,
+      "frame_in": 873,
+      "frame_out": 960,
+      "seconds": 3.625,
+      "key": "K04.png",
+      "subject": "Sora",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Match the two Hinas' lips",
+      "line_ja": "あの人の口が、やっと読めた。"
+    },
+    {
+      "beat": 13,
+      "scene": 5,
+      "frame_in": 960,
+      "frame_out": 1030,
+      "seconds": 2.9167,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.1005,
+        0.0126,
+        0.715
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.722,
+      "action": "Keep the palm in focus",
+      "line_ja": "「今、渡らないで」"
+    },
+    {
+      "beat": 14,
+      "scene": 5,
+      "frame_in": 1030,
+      "frame_out": 1113,
+      "seconds": 3.4583,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "wide pull",
+      "lens_mm": 30,
+      "eye_from": [
+        0.4246,
+        0.2015,
+        1.5848
+      ],
+      "eye_to": [
+        0.9168,
+        0.685,
+        2.8217
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.653,
+      "focus_m_to": 3.045,
+      "action": "Swipe car left to right beyond the curb",
+      "line_ja": "次の瞬間、車が水しぶきを上げた。"
+    },
+    {
+      "beat": 15,
+      "scene": 5,
+      "frame_in": 1113,
+      "frame_out": 1200,
+      "seconds": 3.625,
+      "key": "K05.png",
+      "subject": "Hina",
+      "shot": "CU settle",
+      "lens_mm": 58,
+      "eye_from": [
+        -0.0722,
+        -0.0361,
+        1.0321
+      ],
+      "eye_to": [
+        -0.0819,
+        0.0,
+        0.936
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.035,
+      "focus_m_to": 0.94,
+      "action": "Let the hug settle on a breath",
+      "line_ja": "ピンは消えた。そらは腕の中にいた。"
+    },
+    {
+      "beat": 16,
+      "scene": 6,
+      "frame_in": 1200,
+      "frame_out": 1279,
+      "seconds": 3.2917,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "CU drift",
+      "lens_mm": 65,
+      "eye_from": [
+        0.3629,
+        0.0205,
+        1.1168
+      ],
+      "eye_to": [
+        0.2074,
+        0.038,
+        1.0669
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 1.175,
+      "focus_m_to": 1.087,
+      "action": "Release the tension in the brows",
+      "line_ja": "向こうの私は、笑った。"
+    },
+    {
+      "beat": 17,
+      "scene": 6,
+      "frame_in": 1279,
+      "frame_out": 1361,
+      "seconds": 3.4167,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "ECU insert",
+      "lens_mm": 80,
+      "eye_from": [
+        0.147,
+        0.2124,
+        0.6369
+      ],
+      "eye_to": [
+        0.0865,
+        0.1176,
+        0.5463
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.687,
+      "focus_m_to": 0.566,
+      "action": "Turn her head into darkness on the glint",
+      "line_ja": "あの人の髪から、月がふっと消えた。"
+    },
+    {
+      "beat": 18,
+      "scene": 6,
+      "frame_in": 1361,
+      "frame_out": 1440,
+      "seconds": 3.2917,
+      "key": "K06.png",
+      "subject": "Hina54",
+      "shot": "high insert",
+      "lens_mm": 60,
+      "eye_from": [
+        0.0551,
+        0.6708,
+        0.4491
+      ],
+      "eye_to": [
+        0.0733,
+        0.6071,
+        0.2735
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.809,
+      "focus_m_to": 0.67,
+      "action": "Palm opens as a bead floats toward lens",
+      "line_ja": "私の手のひらに、冷たいしずくが一つ。"
+    },
+    {
+      "beat": 19,
+      "scene": 7,
+      "frame_in": 1440,
+      "frame_out": 1488,
+      "seconds": 2,
+      "key": "OPEN.png",
+      "subject": "Hina",
+      "shot": "CU push",
+      "lens_mm": 50,
+      "eye_from": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "eye_to": [
+        -0.2354,
+        0.051,
+        0.9442
+      ],
+      "roll_from": 0,
+      "roll_to": 0,
+      "focus_m_from": 0.974,
+      "focus_m_to": 0.974,
+      "action": "Return to first pose. Hold hook space clean.",
+      "line_ja": ""
+    }
+  ]
+}
