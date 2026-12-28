@@ -7,8 +7,10 @@
 5. **Edit storyboard** mein har shot suno. Camera, focus aur sound set karo. **Render storyboard** se MP4 nikalo. Agar pehle hi sab decide hai to seedha **Render film** use karo.
 6. **Topic** ka local planner sirf six sample stories mein se select karta hai. Nayi script aur scene ke liye [planner setup](docs/DIRECTOR.md) dekho. Custom world mein AI 50 assets ko arrange aur animate kar sakta hai. Local test ke liye Script mein examples/wind.txt ka text paste karo, Custom choose karo aur examples/wind.json upload karo.
 
-## GitHub
+## PO ANOYA aur Google Colab
 
-Release ZIP mein original Git history aur Astra ki commits `Astra.bundle` mein hain. Agar tum apni linked repo par ye exact version publish karna chahte ho, Git install karke **Publish-Windows.cmd** ya `python scripts/publish.py` use karo. Ye normally tumhara local Git login use karega. Agar fresh GITHUB_TOKEN environment mein pehle se available hai to use sirf usi GitHub repo ke liye use karega. Token ko chat, code ya ZIP mein mat likho. Purana exposed token revoke kar do.
+[Colab notebook](https://colab.research.google.com/github/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/blob/main/notebooks/PO-ANOYA.ipynb) kholo. Story select karo aur **Runtime → Run all** dabao. Download mode mein ready MP4 aayegi. Rebuild mode mein selected story ke assets aur voice download hote hain aur naya MP4 encode hota hai. Token ki zaroorat nahi hai.
 
-Publisher ZIP ki saved commit push karega. Baad mein apne edits ke liye Git clone mein nayi commit banao. Bundle ko independently check karna ho to `python scripts/publish.py --check` use karo.
+**A01** ke andar Japanese voice, baarish, moving camera, gold pin aur umbrella ke 3D shots hain. Baaki 7 videos voice ke saath storyboard reviews hain. [Sab MP4s](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/tags/po-anoya-edits-v1.zip) ya [poori repository](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/heads/main.zip) download kar sakte ho.
+
+GitHub ZIP mein Git history nahi aati. Development ke liye `git clone https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-.git` use karo. Purane offline bundle ke publish tools sirf us purane bundle ke liye hain. Credentials kabhi chat ya repository mein mat likho.

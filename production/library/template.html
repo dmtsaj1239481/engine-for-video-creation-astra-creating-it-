@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101417"><title>PO ANOYA — Downloads</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1060px;padding:0 24px 64px;background:#101417;color:#f6f1e9;font:16px/1.55 system-ui,sans-serif;color-scheme:dark}a,button{color:#ffcf93;cursor:pointer}a{display:block;text-decoration:none}a:hover,button:hover{filter:brightness(1.12)}header{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid #364048}header b{letter-spacing:.18em}header b:before{content:"";display:inline-block;width:.73em;height:.73em;margin-right:10px;border-radius:50%;background:#fa5141}header span{font-size:13px;color:#b7c2c6}section{margin:35px 0 24px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.hero img{border-radius:13px;aspect-ratio:16/10;object-fit:cover;width:100%;display:block}small{color:#ffca8e;font-size:12px;letter-spacing:.1em;font-weight:bold;text-transform:uppercase}h1,h2,p{margin:0}h1{font-size:clamp(34px,4vw,47px);letter-spacing:-.045em;line-height:1.1;margin:7px 0 11px}h2{font-size:22px;letter-spacing:-.03em;margin-bottom:13px}p{color:#b8c4cc;font-size:15px;max-width:78ch}button{border:none;font:inherit}.primary{font-weight:700;border-radius:8px;padding:14px 20px;display:inline-flex;align-items:center;background:#fbca83;color:#211510;margin-top:18px}.primary:disabled{cursor:progress;opacity:.7}.grid{display:grid;gap:9px;grid-template-columns:1fr 1fr}.item{background:#1b2227;border:1px solid #354149;display:flex;align-items:center;gap:8px;padding:14px 16px;border-radius:9px;justify-content:space-between;color:#fcf5ef;min-width:0;text-align:left}.item span{font-size:13px;color:#ffcf93;white-space:nowrap}.item b{font-weight:565}.item i{display:block;color:#b1c0c9;font-size:12px;font-style:normal}.item:hover{border-color:#ffc488}#report{height:auto;display:none;background:#1b252c;border-radius:10px;padding:16px;overflow-wrap:anywhere}progress{width:100%;accent-color:#ffb15b}#save{color:#ffe0a1;font-weight:650}#report p{margin:5px 0}#note{margin-top:10px;font-size:13px}#small{padding:17px 0;border-block:1px solid #364048}code{overflow-wrap:anywhere;font-size:12px;color:#b8c3ca}footer{margin-top:26px}summary{cursor:pointer;color:#ffca8e}
+@media(max-width:740px){.hero,.grid{grid-template-columns:1fr}.hero{gap:18px}section{margin-top:20px}body{padding:0 16px 40px}.item{padding:12px}.hero img{aspect-ratio:2.35/1;object-position:center 41%}.primary{width:100%;justify-content:center}header span{font-size:12px}}
+</style></head><body>
+<header><b>PO ANOYA</b><span>Private downloads</span></header>
+<section class="hero"><img src="poster.jpg" alt="Hina looks up at a red umbrella in a raindrop"><div><small>Rain stories · Visual production kit</small><h1>Download the kit</h1><p>248 files · 260.6 MB. The full kit downloads in smaller pieces, then saves as one verified ZIP.</p><button class="primary" id="full" disabled>Download full ZIP ↓</button><p id="note">On mobile, try one of the smaller ZIPs below first.</p></div></section>
+<div id="report" role="status"><strong id="status"></strong><progress max="100" id="bar"></progress><p id="msg"></p><a id="save"></a></div>
+<div id="small"><h2>Smaller downloads</h2><p>Each button saves a separate ZIP. Extract the ones you want in the same folder. For a quick test, try the guides first. If a tap opens a preview, open the page in your browser and choose Save or Download.</p></div>
+<div id="list"><p id="load">Loading file list…</p></div>
+<footer><details><summary>File integrity</summary><p>PO-ANOYA.zip · SHA-256</p><code id="sha">8b9909daaa618b4e2e17baebcf1ff2128f8462940ff434939bef8c2199546565</code></details></footer>
+<script>
+const $=i=>document.getElementById(i);
+const groups=[['Start here','guides','characters','places','props','covers'],['3D animation & models','motion','portrait','wide'],['Shorts · silent boards, scripts & timing previews','A01','A02','A03','B01','B02','B03','B04'],['The Umbrella That Returned the Rain','long-film','long-boards','long-keys'],['Original image sheets','sources-1','sources-2','sources-3','sources-4','sources-5','sources-6']];
+let info,lastUrl,working=false;
+async function get(url){
+ let last;for(let n=0;n<3;n++){try{const r=await fetch(url,{cache:n?'reload':'default'});if(!r.ok)throw new Error('Request failed ('+r.status+').');return new Uint8Array(await r.arrayBuffer())}catch(e){last=e;await new Promise(r=>setTimeout(r,500))}}throw last
+}
+async function check(bytes,expected){
+ const hash=await crypto.subtle.digest('SHA-256',bytes);
+ if([...new Uint8Array(hash)].map(x=>x.toString(16).padStart(2,'0')).join('')!==expected) throw Error('The file did not pass its integrity check.');
+}
+async function download(single){
+ if(working)return;
+ working=true;$('full').disabled=true;
+ $('report').style.display='block';$('report').scrollIntoView({block:'nearest'});
+ $('save').textContent='';$('save').removeAttribute('href');$('bar').value=0;
+ $('msg').textContent='Keep this tab open until you see Save ZIP.';
+ try{
+ const name=single?single.name:'PO-ANOYA.zip';
+ const active=single?[single]:info.packs;
+ const dest=new Uint8Array(single?single.size:info.total);
+ let received=0;
+ for(const [i,p] of active.entries()){
+  $('status').textContent='Preparing '+(i+1)+' / '+active.length+' · '+p.title;
+  const arr=new Uint8Array(p.size);let j=0;
+  for(const file of p.files){const b=await get(file);arr.set(b,j);j+=b.length}
+  if(j!==p.size)throw Error('Partial download.');await check(arr,p.hash);
+  if(single)dest.set(arr);
+  else for(const [off,start,count] of p.entries)dest.set(arr.subarray(start,start+count),off);
+  received+=p.size;$('bar').value=Math.min(99,100*received/dest.length)
+ }
+ if(!single){const end=Uint8Array.from(atob(info.end),c=>c.charCodeAt(0));dest.set(end,dest.length-end.length);await check(dest,info.full)}
+ if(lastUrl)URL.revokeObjectURL(lastUrl);lastUrl=URL.createObjectURL(new Blob([dest],{type:'application/zip'}));
+ const link=$('save');link.href=lastUrl;link.download=name;link.textContent='Save ZIP · '+name+' ↓';
+ $('status').textContent='Verified and ready';$('bar').value=100;$('msg').textContent='If the download did not start, tap Save ZIP.';link.click()
+ }catch(e){$('status').textContent='Could not finish the download';$('msg').textContent=e.message+' Try a smaller ZIP below or open this page in Chrome or Safari.'}
+ finally{working=false;$('full').disabled=false}
+}
+async function init(){
+ const r=await fetch('package.json');if(!r.ok)throw Error('No file list');info=await r.json();
+ $('load').remove();
+ for(const [group,...ids] of groups){
+  const section=document.createElement('section'); const h=document.createElement('h2');h.textContent=group;section.append(h);
+  const div=document.createElement('div');div.className='grid';
+  for(const id of ids){
+   const p=info.packs.find(x=>x.key===id);if(!p)continue;
+   const part=p.files.length===1?document.createElement('a'):document.createElement('button');
+   if(p.files.length===1){part.href=p.files[0];part.download=p.name}else part.onclick=()=>download(p);
+   part.className='item';part.innerHTML='<div><b>'+p.title+'</b><i>'+p.name+'</i></div><span>'+(p.size<1000000?Math.round(p.size/1000)+' KB':(p.size/1000000).toFixed(1)+' MB')+' ↓</span>';
+   div.append(part)
+  }
+  if(div.children.length){section.append(div);$('list').append(section)}
+ }
+ $('full').disabled=false;$('full').onclick=()=>download(null)
+}
+init().catch(()=>{$('list').innerHTML='<p>Reload this page to get the file list. <a href="PO-guides.zip" download>Try the small guides ZIP</a></p>'})
+</script></body></html>

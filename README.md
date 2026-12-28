@@ -1,5 +1,32 @@
 # Astra Studio
 
+[**Open in Google Colab**](https://colab.research.google.com/github/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/blob/main/notebooks/PO-ANOYA.ipynb) · [**Download the full repository**](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/heads/main.zip) · [Hinglish guide](START-HERE.md)
+
+## PO ANOYA · 雨を返す傘
+
+[![Rain in Reverse · Hina sees her future self at a crossing](films/PO-ANOYA/05_thumbnails/A01-title.jpg)](https://raw.githubusercontent.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/main/production/edits/A01-rain-in-reverse.mp4)
+
+[**Play or save Rain in Reverse**](https://raw.githubusercontent.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/main/production/edits/A01-rain-in-reverse.mp4) · [**13-minute narrated storyboard**](https://raw.githubusercontent.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/main/production/edits/L-narrated-board.mp4) · [**Eight Japanese MP4s**](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/tags/po-anoya-edits-v1.zip)
+
+A01 is a 62-second, illustrated suspense short with Japanese voice, animated rain, two 3D inserts, captions and sound design. The other six Shorts and long story are voiced animatics with camera notes. The human performances remain illustrated. Read [continuity corrections](films/PO-ANOYA/IDENTITY.md) before final animation.
+
+| Download | Contents |
+|---|---|
+| [PO ANOYA visual kit](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/tags/po-anoya-kit-v1.zip) | 248 files including 11 silent MP4s, shot lists, scripts, art, GLBs, shaders and sources |
+| [Art and boards](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/tags/po-anoya-art-v1.zip) | The artwork and editorial planning subset |
+| [Prop motion](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/tags/po-anoya-motion-v1.zip) | Umbrella and cake, 3 original clips and 2 GLBs |
+| [Japanese editions](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/tags/po-anoya-edits-v1.zip) | 8 MP4s including Rain in Reverse |
+| [Astra engine only](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/tags/astra-studio-v1.zip) | Initial standalone Studio snapshot for a small download |
+| [Repository](https://github.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/archive/refs/heads/main.zip) | Current engine, showcase, all PO ANOYA editions, editable audio and production code |
+
+**For Muse** read only [the one-shot route](production/README.md#for-muse) for a PO ANOYA edit or [the engine skill](.agents/skills/astra/SKILL.md) for a new scene. [Production and render guide](production/README.md) · [All video and model downloads](production/DOWNLOADS.md) · [248-file art manifest](films/PO-ANOYA/manifest.md).
+
+### Astra showcase
+
+[Duck farm, 1080 × 1920](https://raw.githubusercontent.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/main/showcase/astra/duck-farm.mp4) · [Twelve looks](https://raw.githubusercontent.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/main/showcase/astra/styles.mp4) · [Rabbit nursery, 3D shot test](https://raw.githubusercontent.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/main/showcase/models/warren.mp4) · [Rabbit family GLB](https://raw.githubusercontent.com/dmtsaj1239481/engine-for-video-creation-astra-creating-it-/main/showcase/models/rabbit-family.glb) · [Scene files](showcase/models)
+
+## The local studio
+
 Make an animated 3D short from a recording, a timed transcript, a script or a topic. Run the studio locally or give an assistant [one short skill](.agents/skills/astra/SKILL.md). The rendering and editing tools work without a coding subscription.
 
 ![Studio with the farm preview, input tabs, render settings and style samples](docs/img/dashboard.png)
